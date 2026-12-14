@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Xuleta</string>
+
+    <string name="etiqueta_paraula">Paraula</string>
+    <string name="etiqueta_traduccio">Traducció</string>
+    <string name="hint_camp">Paraula (max 20 lletres)</string>
+    <string name="boto_esborra">Esborra</string>
+    <string name="titol_llista">Afegeix - Edita - Esborra</string>
+
+    <string name="titol_dues_columnes">Dues columnes</string>
+
+    <string name="menu_inici">Inici</string>
+    <string name="menu_actualitat">Actualitat</string>
+    <string name="menu_esports">Esports</string>
+    <string name="menu_economia">Economia</string>
+    <string name="menu_cultura">Cultura</string>
+    <string name="menu_oci">Oci</string>
+
+    <!-- Titularitat -->
+    <string name="titularitat_publica">Pública</string>
+    <string name="titularitat_privada">Privada</string>
+    <string name="titularitat_concertada">Concertada</string>
+    <string name="titularitat_consorciada">Consorciada</string>
+
+    <!-- Area -->
+    <string name="area_ciencies">Ciències</string>
+    <string name="area_salut">Salut</string>
+    <string name="area_enginyeria">Enginyeria</string>
+    <string name="area_humanitats">Humanitats</string>
+    <string name="area_ciencies_socials">Ciències socials</string>
+    <string name="area_arts">Arts</string>
+
+    <!-- Modalitat -->
+    <string name="modalitat_presencial">Presencial</string>
+    <string name="modalitat_semipresencial">Semipresencial</string>
+    <string name="modalitat_en_linia">En línia</string>
+    <string name="modalitat_dual">Dual</string>
+
+    <!-- Caracteristica -->
+    <string name="caracteristica_projecte">Projecte</string>
+    <string name="caracteristica_practiques">Pràctiques</string>
+    <string name="caracteristica_treball_grupal">Treball grupal</string>
+    <string name="caracteristica_presentacions">Presentacions</string>
+</resources>

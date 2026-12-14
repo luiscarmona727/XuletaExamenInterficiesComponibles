@@ -1,0 +1,3684 @@
+{
+    "universitats": [
+        {
+            "id": "U-01",
+            "nom": "Universitat Politècnica de Roca Negra",
+            "sigles": "UPRN",
+            "ciutat": "Roca Negra",
+            "email": "info@uprn.cat",
+            "descripcio": "És coneguda a tot el món per la seva escola de cartografia.",
+            "alias": null,
+            "anyFundacio": 1653,
+            "dataInauguracio": "1653-10-03",
+            "nombreEstudiants": 25650,
+            "pressupostAnualMilions": 611.19,
+            "puntuacio": 19,
+            "titularitat": "PUBLICA",
+            "teCampusInternacional": false,
+            "logo": "https://placehold.co/200x200/4E342E/FFFFFF/png?text=UPRN",
+            "colorCorporatiu": "#4E342E",
+            "idiomes": [
+                "Àrab"
+            ],
+            "facultats": [
+                "F-001",
+                "F-010",
+                "F-017",
+                "F-018"
+            ]
+        },
+        {
+            "id": "U-02",
+            "nom": "Universitat Tècnica de Old Valyria",
+            "sigles": "UTOV",
+            "ciutat": "Old Valyria",
+            "email": "info@utov.cat",
+            "descripcio": "Va ser refundada després d'un incendi que va destruir la biblioteca de Sentinel.",
+            "alias": "La Torre de Marfil",
+            "anyFundacio": 1703,
+            "dataInauguracio": "1706-08-09",
+            "nombreEstudiants": 4670,
+            "pressupostAnualMilions": 129.51,
+            "puntuacio": 62,
+            "titularitat": "CONSORCIADA",
+            "teCampusInternacional": false,
+            "logo": "https://placehold.co/200x200/1976D2/FFFFFF/png?text=UTOV",
+            "colorCorporatiu": "#1976D2",
+            "idiomes": [
+                "Italià"
+            ],
+            "facultats": [
+                "F-002"
+            ]
+        },
+        {
+            "id": "U-03",
+            "nom": "Universitat Oberta de Riverwood",
+            "sigles": "UOR",
+            "ciutat": "Riverwood",
+            "email": "info@uor.cat",
+            "descripcio": "Els seus professors més antics asseguren que Ragwyle hi va estudiar.",
+            "alias": null,
+            "anyFundacio": 1622,
+            "dataInauguracio": "1625-02-15",
+            "nombreEstudiants": 5514,
+            "pressupostAnualMilions": 171.8,
+            "puntuacio": 60,
+            "titularitat": "PUBLICA",
+            "teCampusInternacional": true,
+            "logo": "https://placehold.co/200x200/EF6C00/FFFFFF/png?text=UOR",
+            "colorCorporatiu": "#EF6C00",
+            "idiomes": [
+                "Castellà",
+                "Anglès"
+            ],
+            "facultats": [
+                "F-003",
+                "F-007"
+            ]
+        },
+        {
+            "id": "U-04",
+            "nom": "Universitat Tècnica de Bree",
+            "sigles": "UTB",
+            "ciutat": "Bree",
+            "email": "info@utb.cat",
+            "descripcio": "Els seus professors més antics asseguren que Yna hi va estudiar.",
+            "alias": "El Far del Nord",
+            "anyFundacio": 1284,
+            "dataInauguracio": "1284-08-03",
+            "nombreEstudiants": 13457,
+            "pressupostAnualMilions": 251.57,
+            "puntuacio": 53,
+            "titularitat": "PUBLICA",
+            "teCampusInternacional": true,
+            "logo": "https://placehold.co/200x200/2E7D32/FFFFFF/png?text=UTB",
+            "colorCorporatiu": "#2E7D32",
+            "idiomes": [
+                "Castellà",
+                "Italià"
+            ],
+            "facultats": [
+                "F-004",
+                "F-015",
+                "F-020"
+            ]
+        },
+        {
+            "id": "U-05",
+            "nom": "Universitat de Pelennor Fields",
+            "sigles": "UPF",
+            "ciutat": "Pelennor Fields",
+            "email": "info@upf.cat",
+            "descripcio": "Va néixer als afores de The Shire com una escola de enginyeria de setges.",
+            "alias": "La Casa dels Savis",
+            "anyFundacio": 1486,
+            "dataInauguracio": "1487-09-21",
+            "nombreEstudiants": 20090,
+            "pressupostAnualMilions": 297.17,
+            "puntuacio": 77,
+            "titularitat": "CONSORCIADA",
+            "teCampusInternacional": true,
+            "logo": "https://placehold.co/200x200/1976D2/FFFFFF/png?text=UPF",
+            "colorCorporatiu": "#1976D2",
+            "idiomes": [
+                "Castellà",
+                "Portuguès",
+                "Francès"
+            ],
+            "facultats": [
+                "F-005",
+                "F-008",
+                "F-011",
+                "F-013",
+                "F-014"
+            ]
+        },
+        {
+            "id": "U-06",
+            "nom": "Universitat de Chroyane",
+            "sigles": "UC",
+            "ciutat": "Chroyane",
+            "email": "info@uc.cat",
+            "descripcio": "Els seus professors més antics asseguren que Beric Dondarrion hi va estudiar.",
+            "alias": null,
+            "anyFundacio": 1504,
+            "dataInauguracio": "1507-05-26",
+            "nombreEstudiants": 16130,
+            "pressupostAnualMilions": 193.94,
+            "puntuacio": 47,
+            "titularitat": "CONCERTADA",
+            "teCampusInternacional": true,
+            "logo": "https://placehold.co/200x200/00838F/FFFFFF/png?text=UC",
+            "colorCorporatiu": "#00838F",
+            "idiomes": [
+                "Francès",
+                "Àrab",
+                "Català"
+            ],
+            "facultats": [
+                "F-006",
+                "F-009",
+                "F-012",
+                "F-016",
+                "F-019"
+            ]
+        }
+    ],
+    "facultats": [
+        {
+            "id": "F-001",
+            "nom": "Institut d'Antropologia",
+            "sigles": "IA",
+            "campus": "Campus del Port",
+            "descripcio": "És el centre de referència en cartografia a Font Gelada.",
+            "historia": "Va començar amb un grup reduït de professors vinguts de Hyarnustar. Va signar un conveni d'intercanvi amb l'acadèmia de Iron Hills. Un llegat de Amymone va permetre construir-hi la biblioteca.",
+            "alias": null,
+            "idUniversitat": "U-01",
+            "anyCreacio": 2020,
+            "dataCreacio": "2020-08-27",
+            "nombreProfessors": 274,
+            "nombreEstudiants": 5496,
+            "superficieMetresQuadrats": 48938.98,
+            "pressupostMilions": 30.01,
+            "valoracioDocencia": 8,
+            "area": "HUMANITATS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/1D180509DF.jpg",
+            "color": "#BF4EF2",
+            "titulacions": [
+                "Grau de Filologia",
+                "Doble Grau de Filosofia"
+            ],
+            "assignatures": [
+                "A0001",
+                "A0030",
+                "A0049",
+                "A0062",
+                "A0097"
+            ]
+        },
+        {
+            "id": "F-002",
+            "nom": "Institut de Robòtica",
+            "sigles": "IR",
+            "campus": "Campus de les Torres",
+            "descripcio": "Els seus laboratoris atrauen investigadors de Samyrian.",
+            "historia": "Va signar un conveni d'intercanvi amb l'acadèmia de Rocaferrera. Va començar amb un grup reduït de professors vinguts de Verkarth. La seva primera degana va ser deixebla de Assire var Anahid.",
+            "alias": "El Claustre",
+            "idUniversitat": "U-02",
+            "anyCreacio": 2008,
+            "dataCreacio": "2008-01-24",
+            "nombreProfessors": 252,
+            "nombreEstudiants": 4670,
+            "superficieMetresQuadrats": 26830.65,
+            "pressupostMilions": 47.53,
+            "valoracioDocencia": 58,
+            "area": "ENGINYERIA",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/E1C34B4580.jpg",
+            "color": "#13E221",
+            "titulacions": [
+                "Grau de Robòtica"
+            ],
+            "assignatures": [
+                "A0002",
+                "A0048",
+                "A0068",
+                "A0071",
+                "A0090"
+            ]
+        },
+        {
+            "id": "F-003",
+            "nom": "Escola Superior de Ceràmica",
+            "sigles": "ESC",
+            "campus": "Campus de Leyda",
+            "descripcio": "Combina la tradició acadèmica amb les pràctiques a Doors of Durin.",
+            "historia": "Durant anys va compartir edifici amb l'escola especialitzada en alquímia. Un llegat de Minisa Whent va permetre construir-hi la biblioteca. Va tancar dos cursos a causa d'una inundació.",
+            "alias": null,
+            "idUniversitat": "U-03",
+            "anyCreacio": 2008,
+            "dataCreacio": "2008-10-13",
+            "nombreProfessors": 321,
+            "nombreEstudiants": 4296,
+            "superficieMetresQuadrats": 15824.54,
+            "pressupostMilions": 46.39,
+            "valoracioDocencia": 19,
+            "area": "ARTS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/RB7IEMA2PS.jpg",
+            "color": "#83F6B8",
+            "titulacions": [
+                "Màster d'Arquitectura",
+                "Grau de Disseny",
+                "Doctorat de Música"
+            ],
+            "assignatures": [
+                "A0003",
+                "A0038",
+                "A0045",
+                "A0081",
+                "A0087",
+                "A0093"
+            ]
+        },
+        {
+            "id": "F-004",
+            "nom": "Escola Superior de Química",
+            "sigles": "ESQ",
+            "campus": "Campus Vell",
+            "descripcio": "Ocupa un antic edifici restaurat prop de Tyrosh.",
+            "historia": "Els seus primers titulats van marxar a treballar a Coll de Cendra. Va signar un conveni d'intercanvi amb l'acadèmia de Gwendeith. Cada any commemora la seva fundació amb una lliçó pública. Un llegat de Polyxena va permetre construir-hi la biblioteca.",
+            "alias": null,
+            "idUniversitat": "U-04",
+            "anyCreacio": 2013,
+            "dataCreacio": "2013-08-10",
+            "nombreProfessors": 369,
+            "nombreEstudiants": 8273,
+            "superficieMetresQuadrats": 25725.67,
+            "pressupostMilions": 41.25,
+            "valoracioDocencia": 32,
+            "area": "CIENCIES",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/Q0CVAI7178.jpg",
+            "color": "#678625",
+            "titulacions": [
+                "Grau d'Astronomia",
+                "Doble Grau d'Oceanografia",
+                "Grau de Matemàtiques",
+                "Doble Grau de Botànica"
+            ],
+            "assignatures": [
+                "A0004",
+                "A0026",
+                "A0052"
+            ]
+        },
+        {
+            "id": "F-005",
+            "nom": "Centre d'Estudis d'Electrònica",
+            "sigles": "CEE",
+            "campus": "Campus Sud",
+            "descripcio": "Els seus laboratoris atrauen investigadors de Rocaferrera.",
+            "historia": "Va tancar dos cursos a causa d'una inundació. Durant anys va compartir edifici amb l'escola especialitzada en medicina. Va signar un conveni d'intercanvi amb l'acadèmia de Sentinel.",
+            "alias": null,
+            "idUniversitat": "U-05",
+            "anyCreacio": 2008,
+            "dataCreacio": "2008-10-12",
+            "nombreProfessors": 363,
+            "nombreEstudiants": 743,
+            "superficieMetresQuadrats": 24968.17,
+            "pressupostMilions": 66.25,
+            "valoracioDocencia": 90,
+            "area": "ENGINYERIA",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/E0F31A37AD.jpg",
+            "color": "#DC65A7",
+            "titulacions": [
+                "Doble Grau d'Enginyeria de Setges",
+                "Grau de Mines",
+                "Màster de Robòtica",
+                "Doctorat de Telecomunicacions"
+            ],
+            "assignatures": [
+                "A0005",
+                "A0069",
+                "A0074"
+            ]
+        },
+        {
+            "id": "F-006",
+            "nom": "Institut d'Oceanografia",
+            "sigles": "IO",
+            "campus": "Campus del Port",
+            "descripcio": "Ocupa un antic edifici restaurat prop de Dwyynen.",
+            "historia": "Cada any commemora la seva fundació amb una lliçó pública. Va signar un conveni d'intercanvi amb l'acadèmia de Mines of Moria.",
+            "alias": null,
+            "idUniversitat": "U-06",
+            "anyCreacio": 2011,
+            "dataCreacio": "2011-02-06",
+            "nombreProfessors": 237,
+            "nombreEstudiants": 2087,
+            "superficieMetresQuadrats": 35104.16,
+            "pressupostMilions": 30.65,
+            "valoracioDocencia": 48,
+            "area": "CIENCIES",
+            "activa": false,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/1755E9DB9C.jpg",
+            "color": "#CF96BB",
+            "titulacions": [
+                "Màster de Química",
+                "Grau de Geologia",
+                "Màster d'Estadística"
+            ],
+            "assignatures": [
+                "A0006",
+                "A0055",
+                "A0056",
+                "A0066",
+                "A0078",
+                "A0095",
+                "A0099",
+                "A0100"
+            ]
+        },
+        {
+            "id": "F-007",
+            "nom": "Centre d'Estudis de Matemàtiques",
+            "sigles": "CEM",
+            "campus": "Campus de Dark Land",
+            "descripcio": "És el centre de referència en medicina a Creyden.",
+            "historia": "Un llegat de Vernon Roche va permetre construir-hi la biblioteca.",
+            "alias": null,
+            "idUniversitat": "U-03",
+            "anyCreacio": 2009,
+            "dataCreacio": "2009-02-12",
+            "nombreProfessors": 389,
+            "nombreEstudiants": 1218,
+            "superficieMetresQuadrats": 15006.43,
+            "pressupostMilions": 32.55,
+            "valoracioDocencia": 24,
+            "area": "CIENCIES",
+            "activa": false,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/GJQPY6MXWA.jpg",
+            "color": "#F67172",
+            "titulacions": [
+                "Grau de Física",
+                "Doble Grau de Botànica",
+                "Doble Grau de Física",
+                "Doctorat de Botànica"
+            ],
+            "assignatures": [
+                "A0007",
+                "A0043",
+                "A0044",
+                "A0047",
+                "A0051",
+                "A0072",
+                "A0080",
+                "A0084"
+            ]
+        },
+        {
+            "id": "F-008",
+            "nom": "Institut d'Art Dramàtic",
+            "sigles": "IAD",
+            "campus": "Campus Nord",
+            "descripcio": "Ocupa un antic edifici restaurat prop de High Pass.",
+            "historia": "Un llegat de Caranthir va permetre construir-hi la biblioteca. Els seus primers titulats van marxar a treballar a Carreras. La seva primera degana va ser deixebla de Ganymede.",
+            "alias": null,
+            "idUniversitat": "U-05",
+            "anyCreacio": 2010,
+            "dataCreacio": "2010-09-13",
+            "nombreProfessors": 83,
+            "nombreEstudiants": 6291,
+            "superficieMetresQuadrats": 56697.8,
+            "pressupostMilions": 38.17,
+            "valoracioDocencia": 21,
+            "area": "ARTS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/NMKKFKEPFN.jpg",
+            "color": "#7D3E39",
+            "titulacions": [
+                "Doctorat d'Arquitectura",
+                "Màster de Restauració",
+                "Doctorat de Restauració",
+                "Doble Grau de Ceràmica"
+            ],
+            "assignatures": [
+                "A0008",
+                "A0041"
+            ]
+        },
+        {
+            "id": "F-009",
+            "nom": "Institut de Disseny",
+            "sigles": "ID",
+            "campus": "Campus de les Torres",
+            "descripcio": "Ocupa un antic edifici restaurat prop de Yunkai.",
+            "historia": "Cada any commemora la seva fundació amb una lliçó pública. Va signar un conveni d'intercanvi amb l'acadèmia de Castellsalvatge. Un llegat de Olgierd von Everec va permetre construir-hi la biblioteca.",
+            "alias": null,
+            "idUniversitat": "U-06",
+            "anyCreacio": 2008,
+            "dataCreacio": "2008-08-21",
+            "nombreProfessors": 392,
+            "nombreEstudiants": 2537,
+            "superficieMetresQuadrats": 51355.78,
+            "pressupostMilions": 38.34,
+            "valoracioDocencia": 67,
+            "area": "ARTS",
+            "activa": false,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/LMIDOG9JVZ.jpg",
+            "color": "#9F7A22",
+            "titulacions": [
+                "Grau de Dansa",
+                "Doctorat de Cinema"
+            ],
+            "assignatures": [
+                "A0009",
+                "A0060",
+                "A0061",
+                "A0073",
+                "A0094"
+            ]
+        },
+        {
+            "id": "F-010",
+            "nom": "Institut de Sociologia",
+            "sigles": "IS",
+            "campus": "Campus del Port",
+            "descripcio": "Destaca per la recerca en arquitectura.",
+            "historia": "Els seus primers titulats van marxar a treballar a Long Marshes. Durant anys va compartir edifici amb l'escola especialitzada en filosofia.",
+            "alias": null,
+            "idUniversitat": "U-01",
+            "anyCreacio": 2006,
+            "dataCreacio": "2006-12-02",
+            "nombreProfessors": 338,
+            "nombreEstudiants": 3636,
+            "superficieMetresQuadrats": 37744.6,
+            "pressupostMilions": 61.59,
+            "valoracioDocencia": 7,
+            "area": "CIENCIES_SOCIALS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/CNR0WYMVJX.jpg",
+            "color": "#E6D5AC",
+            "titulacions": [
+                "Màster d'Economia",
+                "Doble Grau de Treball Social",
+                "Doctorat de Periodisme",
+                "Doble Grau de Dret"
+            ],
+            "assignatures": [
+                "A0010",
+                "A0023",
+                "A0040"
+            ]
+        },
+        {
+            "id": "F-011",
+            "nom": "Escola Superior de Robòtica",
+            "sigles": "ESR",
+            "campus": "Campus del Port",
+            "descripcio": "És el centre de referència en dret a Chroyane.",
+            "historia": "Cada any commemora la seva fundació amb una lliçó pública. Va signar un conveni d'intercanvi amb l'acadèmia de Roca Negra. Durant anys va compartir edifici amb l'escola especialitzada en filosofia.",
+            "alias": null,
+            "idUniversitat": "U-05",
+            "anyCreacio": 2011,
+            "dataCreacio": "2011-03-21",
+            "nombreProfessors": 371,
+            "nombreEstudiants": 8201,
+            "superficieMetresQuadrats": 10746.19,
+            "pressupostMilions": 74.45,
+            "valoracioDocencia": 74,
+            "area": "ENGINYERIA",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/RBTRMJLFLY.jpg",
+            "color": "#E1E269",
+            "titulacions": [
+                "Grau d'Enginyeria Civil",
+                "Doctorat d'Enginyeria Naval",
+                "Doctorat d'Informàtica",
+                "Grau de Mecànica"
+            ],
+            "assignatures": [
+                "A0011",
+                "A0033",
+                "A0035",
+                "A0076",
+                "A0077"
+            ]
+        },
+        {
+            "id": "F-012",
+            "nom": "Facultat de Treball Social",
+            "sigles": "FTS",
+            "campus": "Campus de Rorikstead",
+            "descripcio": "Ocupa un antic edifici restaurat prop de Bhorash.",
+            "historia": "Va tancar dos cursos a causa d'una inundació. Va signar un conveni d'intercanvi amb l'acadèmia de Grey Mountains.",
+            "alias": null,
+            "idUniversitat": "U-06",
+            "anyCreacio": 2016,
+            "dataCreacio": "2016-07-21",
+            "nombreProfessors": 31,
+            "nombreEstudiants": 979,
+            "superficieMetresQuadrats": 46366.03,
+            "pressupostMilions": 22.0,
+            "valoracioDocencia": 24,
+            "area": "CIENCIES_SOCIALS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/ZTKNRFITX4.jpg",
+            "color": "#964944",
+            "titulacions": [
+                "Doble Grau de Sociologia",
+                "Doctorat d'Economia",
+                "Doble Grau de Turisme"
+            ],
+            "assignatures": [
+                "A0012",
+                "A0021",
+                "A0032",
+                "A0054",
+                "A0070",
+                "A0086",
+                "A0091"
+            ]
+        },
+        {
+            "id": "F-013",
+            "nom": "Escola Superior d'Electrònica",
+            "sigles": "ESE",
+            "campus": "Campus del Port",
+            "descripcio": "Ocupa un antic edifici restaurat prop de Gulltown.",
+            "historia": "Un llegat de Calanthe va permetre construir-hi la biblioteca.",
+            "alias": null,
+            "idUniversitat": "U-05",
+            "anyCreacio": 2008,
+            "dataCreacio": "2008-10-27",
+            "nombreProfessors": 451,
+            "nombreEstudiants": 1363,
+            "superficieMetresQuadrats": 47128.79,
+            "pressupostMilions": 66.99,
+            "valoracioDocencia": 83,
+            "area": "ENGINYERIA",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/W1BELZTZVK.jpg",
+            "color": "#A9AE45",
+            "titulacions": [
+                "Màster d'Aeronàutica",
+                "Grau de Mecànica",
+                "Màster de Mecànica",
+                "Doble Grau de Mecànica"
+            ],
+            "assignatures": [
+                "A0013",
+                "A0057"
+            ]
+        },
+        {
+            "id": "F-014",
+            "nom": "Institut de Geografia",
+            "sigles": "IG",
+            "campus": "Campus Vell",
+            "descripcio": "Els seus laboratoris atrauen investigadors de Fens of Serech.",
+            "historia": "Els seus primers titulats van marxar a treballar a Castellsalvatge. Un llegat de Lew va permetre construir-hi la biblioteca. Va començar amb un grup reduït de professors vinguts de Dun Dâre. Va signar un conveni d'intercanvi amb l'acadèmia de Beauclair.",
+            "alias": null,
+            "idUniversitat": "U-05",
+            "anyCreacio": 2008,
+            "dataCreacio": "2008-10-25",
+            "nombreProfessors": 114,
+            "nombreEstudiants": 3492,
+            "superficieMetresQuadrats": 28633.81,
+            "pressupostMilions": 34.84,
+            "valoracioDocencia": 12,
+            "area": "HUMANITATS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/NEYZ549NTT.jpg",
+            "color": "#84E1FD",
+            "titulacions": [
+                "Doctorat d'Arqueologia",
+                "Doctorat de Paleografia",
+                "Màster de Geografia"
+            ],
+            "assignatures": [
+                "A0014",
+                "A0050",
+                "A0058",
+                "A0064",
+                "A0083"
+            ]
+        },
+        {
+            "id": "F-015",
+            "nom": "Escola Superior de Filologia",
+            "sigles": "ESF",
+            "campus": "Campus de The Rivers and Beacon-Hills of Gondor",
+            "descripcio": "Ocupa un antic edifici restaurat prop de Old Ford.",
+            "historia": "Cada any commemora la seva fundació amb una lliçó pública.",
+            "alias": "La Casa Gran",
+            "idUniversitat": "U-04",
+            "anyCreacio": 2014,
+            "dataCreacio": "2014-12-13",
+            "nombreProfessors": 30,
+            "nombreEstudiants": 3946,
+            "superficieMetresQuadrats": 30615.49,
+            "pressupostMilions": 28.37,
+            "valoracioDocencia": 40,
+            "area": "HUMANITATS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/8KGCJNXKCJ.jpg",
+            "color": "#32047E",
+            "titulacions": [
+                "Doble Grau d'Estudis Clàssics"
+            ],
+            "assignatures": [
+                "A0015",
+                "A0028",
+                "A0042",
+                "A0079",
+                "A0082",
+                "A0089",
+                "A0096"
+            ]
+        },
+        {
+            "id": "F-016",
+            "nom": "Facultat de Veterinària",
+            "sigles": "FV",
+            "campus": "Campus Central",
+            "descripcio": "Els seus laboratoris atrauen investigadors de Erebor.",
+            "historia": "Durant anys va compartir edifici amb l'escola especialitzada en enginyeria de setges. La seva primera degana va ser deixebla de Bellerophon. Un llegat de Castor va permetre construir-hi la biblioteca.",
+            "alias": null,
+            "idUniversitat": "U-06",
+            "anyCreacio": 2010,
+            "dataCreacio": "2010-01-15",
+            "nombreProfessors": 485,
+            "nombreEstudiants": 8576,
+            "superficieMetresQuadrats": 15882.88,
+            "pressupostMilions": 43.54,
+            "valoracioDocencia": 94,
+            "area": "SALUT",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/SNX6M0KJ2G.jpg",
+            "color": "#D91F69",
+            "titulacions": [
+                "Màster de Veterinària",
+                "Doctorat de Medicina",
+                "Doctorat de Farmàcia"
+            ],
+            "assignatures": [
+                "A0016",
+                "A0024",
+                "A0025",
+                "A0034",
+                "A0053",
+                "A0063"
+            ]
+        },
+        {
+            "id": "F-017",
+            "nom": "Institut d'Herbologia",
+            "sigles": "IH",
+            "campus": "Campus de Rocaferrera",
+            "descripcio": "És el centre de referència en enginyeria de setges a Bag-End.",
+            "historia": "Un llegat de All-for-Joffrey va permetre construir-hi la biblioteca. Els seus primers titulats van marxar a treballar a Long Marshes.",
+            "alias": null,
+            "idUniversitat": "U-01",
+            "anyCreacio": 2017,
+            "dataCreacio": "2017-10-25",
+            "nombreProfessors": 477,
+            "nombreEstudiants": 8973,
+            "superficieMetresQuadrats": 28608.99,
+            "pressupostMilions": 74.75,
+            "valoracioDocencia": 37,
+            "area": "SALUT",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/NJ7HAIDRGG.jpg",
+            "color": "#119256",
+            "titulacions": [
+                "Doctorat de Fisioteràpia",
+                "Grau de Podologia",
+                "Màster d'Infermeria"
+            ],
+            "assignatures": [
+                "A0017",
+                "A0027",
+                "A0031",
+                "A0065",
+                "A0088"
+            ]
+        },
+        {
+            "id": "F-018",
+            "nom": "Institut de Paleografia",
+            "sigles": "IP",
+            "campus": "Campus de Sar Meel",
+            "descripcio": "Ocupa un antic edifici restaurat prop de Port Ambre.",
+            "historia": "Va signar un conveni d'intercanvi amb l'acadèmia de The Misty Mountains.",
+            "alias": null,
+            "idUniversitat": "U-01",
+            "anyCreacio": 2008,
+            "dataCreacio": "2008-07-09",
+            "nombreProfessors": 371,
+            "nombreEstudiants": 7545,
+            "superficieMetresQuadrats": 40655.63,
+            "pressupostMilions": 76.43,
+            "valoracioDocencia": 62,
+            "area": "HUMANITATS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/ZJAMY1RLNW.jpg",
+            "color": "#FAA238",
+            "titulacions": [
+                "Grau de Filologia",
+                "Doctorat d'Arqueologia",
+                "Grau d'Arqueologia"
+            ],
+            "assignatures": [
+                "A0018",
+                "A0029",
+                "A0039",
+                "A0059",
+                "A0075",
+                "A0085",
+                "A0098"
+            ]
+        },
+        {
+            "id": "F-019",
+            "nom": "Facultat de Belles Arts",
+            "sigles": "FBA",
+            "campus": "Campus Nord",
+            "descripcio": "Els seus laboratoris atrauen investigadors de Haven of the Eldar.",
+            "historia": "Cada any commemora la seva fundació amb una lliçó pública. Durant anys va compartir edifici amb l'escola especialitzada en dret. La seva primera degana va ser deixebla de Wendel Frey.",
+            "alias": "La Fàbrica de Savis",
+            "idUniversitat": "U-06",
+            "anyCreacio": 2015,
+            "dataCreacio": "2015-05-27",
+            "nombreProfessors": 293,
+            "nombreEstudiants": 1951,
+            "superficieMetresQuadrats": 37168.38,
+            "pressupostMilions": 51.36,
+            "valoracioDocencia": 87,
+            "area": "ARTS",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/ZG0SMF6TNJ.jpg",
+            "color": "#DB03D7",
+            "titulacions": [
+                "Màster de Música",
+                "Doble Grau de Música",
+                "Grau d'Arquitectura",
+                "Grau de Restauració"
+            ],
+            "assignatures": [
+                "A0019",
+                "A0036",
+                "A0046",
+                "A0092"
+            ]
+        },
+        {
+            "id": "F-020",
+            "nom": "Escola Superior de Mines",
+            "sigles": "ESM",
+            "campus": "Campus Central",
+            "descripcio": "Combina la tradició acadèmica amb les pràctiques a Alcaire.",
+            "historia": "La seva primera degana va ser deixebla de Thaler.",
+            "alias": null,
+            "idUniversitat": "U-04",
+            "anyCreacio": 2013,
+            "dataCreacio": "2013-06-05",
+            "nombreProfessors": 208,
+            "nombreEstudiants": 1238,
+            "superficieMetresQuadrats": 44924.76,
+            "pressupostMilions": 66.2,
+            "valoracioDocencia": 87,
+            "area": "ENGINYERIA",
+            "activa": true,
+            "foto": "https://cdn.stocksnap.io/img-thumbs/960w/PDZMKNQLBI.jpg",
+            "color": "#53CB67",
+            "titulacions": [
+                "Màster d'Informàtica",
+                "Màster de Mines"
+            ],
+            "assignatures": [
+                "A0020",
+                "A0022",
+                "A0037",
+                "A0067"
+            ]
+        }
+    ],
+    "assignatures": [
+        {
+            "id": "A0001",
+            "nom": "Fonaments de Pedagogia III",
+            "codi": "TW0001",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en cartografia.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Disseny i desenvolupament d'un projecte final. Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-001",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 4,
+            "dificultat": 93,
+            "dataInici": "2023-09-05",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ANC5ACJ7V0.jpg",
+            "colorIdentificador": "#1EEBA8",
+            "etiquetes": [
+                "Laboratori",
+                "Treball de camp"
+            ],
+            "competencies": [
+                "Ètica professional",
+                "Recerca",
+                "Competència digital"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0002",
+            "nom": "Principis d'Arqueologia II",
+            "codi": "DM0002",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en filosofia.",
+            "continguts": "Aplicacions a alquímia.",
+            "idFacultat": "F-002",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 3,
+            "dificultat": 69,
+            "dataInici": "2024-02-04",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/CN63QSUO8C.jpg",
+            "colorIdentificador": "#E8FDB2",
+            "etiquetes": [],
+            "competencies": [
+                "Comunicació oral",
+                "Autonomia"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0003",
+            "nom": "Fonaments de Lògica I",
+            "codi": "GK0003",
+            "descripcio": "Es basa en casos pràctics documentats a Font Gelada.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-003",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 4,
+            "dificultat": 99,
+            "dataInici": "2025-09-11",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/0SP70JWWOK.jpg",
+            "colorIdentificador": "#D20E39",
+            "etiquetes": [
+                "Bilingüe"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Comunicació escrita",
+                "Recerca"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0004",
+            "nom": "Taller d'Escultura I",
+            "codi": "QL0004",
+            "descripcio": "Es basa en casos pràctics documentats a Mirt.",
+            "continguts": "Lectura crítica de textos atribuïts a Phaedra.",
+            "idFacultat": "F-004",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 1,
+            "dificultat": 16,
+            "dataInici": "2021-02-12",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9Z7XRBK4N5.jpg",
+            "colorIdentificador": "#DD3715",
+            "etiquetes": [
+                "Pràctica"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Comunicació oral",
+                "Comunicació escrita"
+            ],
+            "observacions": "Inclou una sortida de camp a Oldtown.",
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0005",
+            "nom": "Taller de Disseny Gràfic",
+            "codi": "HZ0005",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Estudi de casos reals de Astapor.",
+            "idFacultat": "F-005",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 2,
+            "dificultat": 31,
+            "dataInici": "2025-02-08",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/C4001BDB1C.jpg",
+            "colorIdentificador": "#8931FF",
+            "etiquetes": [
+                "Pràctica"
+            ],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0006",
+            "nom": "Teoria d'Alquímia I",
+            "codi": "EW0006",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Estudi de casos reals de Old Ghis. Aplicacions a alquímia.",
+            "idFacultat": "F-006",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 1,
+            "dificultat": 18,
+            "dataInici": "2022-02-02",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/D8RFKPCP0G.jpg",
+            "colorIdentificador": "#D803B1",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0007",
+            "nom": "Taller d'Història Medieval III",
+            "codi": "RF0007",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Aplicacions a cartografia. Mètodes quantitatius i anàlisi de resultats. Lectura crítica de textos atribuïts a Vilgefortz.",
+            "idFacultat": "F-007",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 3,
+            "dificultat": 57,
+            "dataInici": "2025-02-14",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/NYW89JV2DL.jpg",
+            "colorIdentificador": "#F4132C",
+            "etiquetes": [
+                "Treball de camp"
+            ],
+            "competencies": [],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0008",
+            "nom": "Tècniques de Comptabilitat I",
+            "codi": "XE0008",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Evolució històrica de la disciplina a Roca Negra.",
+            "idFacultat": "F-008",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 4,
+            "dificultat": 84,
+            "dataInici": "2024-09-10",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/GTWPBBTRRN.jpg",
+            "colorIdentificador": "#565A9A",
+            "etiquetes": [
+                "Recerca"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Recerca"
+            ],
+            "observacions": "Inclou una sortida de camp a Sar Meel.",
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0009",
+            "nom": "Seminari d'Història Medieval",
+            "codi": "NZ0009",
+            "descripcio": "Revisa els autors clàssics, des de Gerardys fins a l'actualitat.",
+            "continguts": "Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-009",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 83,
+            "dataInici": "2022-02-03",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3CNOEZPLFX.jpg",
+            "colorIdentificador": "#D10C1D",
+            "etiquetes": [
+                "Pràctica",
+                "Recerca",
+                "Avançada"
+            ],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0010",
+            "nom": "Fonaments de Farmacologia III",
+            "codi": "UU0010",
+            "descripcio": "Es basa en casos pràctics documentats a White Harbor.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Estudi de casos reals de Verkarth. Aplicacions a filosofia.",
+            "idFacultat": "F-010",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 4,
+            "dificultat": 76,
+            "dataInici": "2022-02-11",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/6XANS2384I.jpg",
+            "colorIdentificador": "#7D0BFD",
+            "etiquetes": [
+                "Introductòria",
+                "Bilingüe",
+                "Avançada"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Resolució de problemes"
+            ],
+            "observacions": "Es recomana tenir un nivell mitjà d'anglès.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0011",
+            "nom": "Seminari d'Alquímia",
+            "codi": "SA0011",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Mètodes quantitatius i anàlisi de resultats. Aplicacions a filosofia. Lectura crítica de textos atribuïts a Melara Hetherspoon.",
+            "idFacultat": "F-011",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 19,
+            "dataInici": "2023-09-10",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/FYEZGHNQVR.jpg",
+            "colorIdentificador": "#C9A6AB",
+            "etiquetes": [],
+            "competencies": [
+                "Resolució de problemes"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0012",
+            "nom": "Gestió d'Escultura",
+            "codi": "SE0012",
+            "descripcio": "Revisa els autors clàssics, des de Polyxena fins a l'actualitat.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Estudi de casos reals de Ykalon. Disseny i desenvolupament d'un projecte final. Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-012",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 2,
+            "dificultat": 48,
+            "dataInici": "2021-09-13",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/RXY5YRZYUE.jpg",
+            "colorIdentificador": "#93AAAC",
+            "etiquetes": [
+                "Laboratori"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Resolució de problemes"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0013",
+            "nom": "Taller de Macroeconomia",
+            "codi": "SL0013",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Aplicacions a arquitectura. Evolució històrica de la disciplina a Estanyfosc.",
+            "idFacultat": "F-013",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 56,
+            "dataInici": "2022-09-09",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/52LHZAYJRB.jpg",
+            "colorIdentificador": "#74C07D",
+            "etiquetes": [
+                "Bilingüe",
+                "Laboratori"
+            ],
+            "competencies": [],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0014",
+            "nom": "Teoria de Paleografia III",
+            "codi": "IY0014",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Leyda.",
+            "continguts": "Lectura crítica de textos atribuïts a Odysseus.",
+            "idFacultat": "F-014",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 37,
+            "dataInici": "2023-02-09",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/E8B93085D8.jpg",
+            "colorIdentificador": "#127FD6",
+            "etiquetes": [],
+            "competencies": [
+                "Pensament crític",
+                "Comunicació oral",
+                "Comunicació escrita"
+            ],
+            "observacions": "L'avaluació continuada és obligatòria.",
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0015",
+            "nom": "Pràctica de Fisiologia III",
+            "codi": "TA0015",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Estudi de casos reals de River Running. Normativa, ètica i bones pràctiques professionals. Lectura crítica de textos atribuïts a Hector.",
+            "idFacultat": "F-015",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 3,
+            "dificultat": 58,
+            "dataInici": "2021-09-01",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/HDWDWONFBI.jpg",
+            "colorIdentificador": "#F5D91E",
+            "etiquetes": [
+                "Teòrica",
+                "Optativa destacada"
+            ],
+            "competencies": [
+                "Recerca"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0016",
+            "nom": "Metodologia de Comptabilitat I",
+            "codi": "VE0016",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Normativa, ètica i bones pràctiques professionals.",
+            "idFacultat": "F-016",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 3,
+            "dificultat": 57,
+            "dataInici": "2023-09-11",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3KMIS07MEV.jpg",
+            "colorIdentificador": "#C9A1E5",
+            "etiquetes": [
+                "Optativa destacada",
+                "Teòrica",
+                "Interdisciplinària"
+            ],
+            "competencies": [
+                "Autonomia"
+            ],
+            "observacions": "Es recomana tenir un nivell mitjà d'anglès.",
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0017",
+            "nom": "Teoria de Macroeconomia",
+            "codi": "RH0017",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Tol Morwen.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Lectura crítica de textos atribuïts a King Radovid.",
+            "idFacultat": "F-017",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 2,
+            "dificultat": 50,
+            "dataInici": "2025-09-07",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/4BR2JDSSA1.jpg",
+            "colorIdentificador": "#D3A0DF",
+            "etiquetes": [],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0018",
+            "nom": "Fonaments de Màrqueting II",
+            "codi": "RZ0018",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en medicina.",
+            "continguts": "Evolució històrica de la disciplina a Haven of the Eldar. Lectura crítica de textos atribuïts a Ganymede.",
+            "idFacultat": "F-018",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 3,
+            "dificultat": 66,
+            "dataInici": "2024-02-11",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9CQ2GDORNQ.jpg",
+            "colorIdentificador": "#F39741",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0019",
+            "nom": "Metodologia d'Alquímia II",
+            "codi": "SM0019",
+            "descripcio": "Es basa en casos pràctics documentats a Scala.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-019",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 47,
+            "dataInici": "2023-02-14",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ZMINJHNLV1.jpg",
+            "colorIdentificador": "#15DE2D",
+            "etiquetes": [
+                "Laboratori",
+                "Introductòria"
+            ],
+            "competencies": [
+                "Comunicació escrita",
+                "Autonomia",
+                "Ètica professional"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0020",
+            "nom": "Història de Filosofia",
+            "codi": "DM0020",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Nargothrond.",
+            "continguts": "Estudi de casos reals de Belhaven. Mètodes quantitatius i anàlisi de resultats. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-020",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 3,
+            "dificultat": 60,
+            "dataInici": "2021-02-05",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/Y74AX3CEUY.jpg",
+            "colorIdentificador": "#578253",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": "L'avaluació continuada és obligatòria.",
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0021",
+            "nom": "Tècniques d'Ètica",
+            "codi": "MJ0021",
+            "descripcio": "Es basa en casos pràctics documentats a Yunkai.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals.",
+            "idFacultat": "F-012",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 1,
+            "dificultat": 11,
+            "dataInici": "2021-09-13",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/1OBXVC1ARF.jpg",
+            "colorIdentificador": "#AA8440",
+            "etiquetes": [
+                "Introductòria",
+                "Laboratori",
+                "Avançada"
+            ],
+            "competencies": [],
+            "observacions": "Inclou una sortida de camp a Cirith Ungol.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0022",
+            "nom": "Fonaments d'Anatomia II",
+            "codi": "JL0022",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en arquitectura.",
+            "continguts": "Evolució històrica de la disciplina a Helgen. Aplicacions a enginyeria de setges. Lectura crítica de textos atribuïts a Ermion. Aplicacions a medicina.",
+            "idFacultat": "F-020",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 2,
+            "dataInici": "2023-09-12",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/Q16N4S7W40.jpg",
+            "colorIdentificador": "#138BEB",
+            "etiquetes": [
+                "Teòrica",
+                "Avançada"
+            ],
+            "competencies": [
+                "Comunicació escrita"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0023",
+            "nom": "Laboratori de Pedagogia III",
+            "codi": "KH0023",
+            "descripcio": "Es basa en casos pràctics documentats a Angband.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Lectura crítica de textos atribuïts a Mace Tyrell.",
+            "idFacultat": "F-010",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 83,
+            "dataInici": "2022-02-07",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/DGF2LFZ6JJ.jpg",
+            "colorIdentificador": "#63D834",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": "Inclou una sortida de camp a Abah's Landing.",
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0024",
+            "nom": "Laboratori de Filosofia",
+            "codi": "LS0024",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en cartografia.",
+            "continguts": "Evolució històrica de la disciplina a Ilmen. Normativa, ètica i bones pràctiques professionals.",
+            "idFacultat": "F-016",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 2,
+            "dificultat": 42,
+            "dataInici": "2023-09-12",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/HECYA5SP1L.jpg",
+            "colorIdentificador": "#3C2B0B",
+            "etiquetes": [
+                "Treball de camp",
+                "Teòrica"
+            ],
+            "competencies": [
+                "Comunicació escrita"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0025",
+            "nom": "Història de Termodinàmica",
+            "codi": "UQ0025",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Estudi de casos reals de Dawnstar. Lectura crítica de textos atribuïts a Chrysippus. Aplicacions a arquitectura.",
+            "idFacultat": "F-016",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 5,
+            "dataInici": "2023-09-14",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/NAOWFGI5EF.jpg",
+            "colorIdentificador": "#8AE64D",
+            "etiquetes": [
+                "Optativa destacada"
+            ],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0026",
+            "nom": "Història de Comptabilitat III",
+            "codi": "XV0026",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Evolució històrica de la disciplina a Wilderland.",
+            "idFacultat": "F-004",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 1,
+            "dificultat": 18,
+            "dataInici": "2025-09-08",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/S059QDGBOG.jpg",
+            "colorIdentificador": "#E54CD2",
+            "etiquetes": [],
+            "competencies": [
+                "Pensament crític",
+                "Treball en equip"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0027",
+            "nom": "Història de Mecànica II",
+            "codi": "DI0027",
+            "descripcio": "Revisa els autors clàssics, des de Iorveth fins a l'actualitat.",
+            "continguts": "Estudi de casos reals de Lyria.",
+            "idFacultat": "F-017",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 43,
+            "dataInici": "2024-09-01",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/1QW7GWTYFF.jpg",
+            "colorIdentificador": "#7883B2",
+            "etiquetes": [
+                "Bilingüe",
+                "Teòrica"
+            ],
+            "competencies": [
+                "Resolució de problemes"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0028",
+            "nom": "Fonaments d'Escultura III",
+            "codi": "TQ0028",
+            "descripcio": "Es basa en casos pràctics documentats a Torre del Corb.",
+            "continguts": "Aplicacions a alquímia.",
+            "idFacultat": "F-015",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 1,
+            "dificultat": 9,
+            "dataInici": "2023-02-05",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ANC5ACJ7V0.jpg",
+            "colorIdentificador": "#C3C9E4",
+            "etiquetes": [
+                "Introductòria"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Resolució de problemes",
+                "Autonomia"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0029",
+            "nom": "Taller d'Astronomia II",
+            "codi": "GR0029",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en enginyeria de setges.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-018",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 4,
+            "dificultat": 92,
+            "dataInici": "2023-09-02",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/CN63QSUO8C.jpg",
+            "colorIdentificador": "#D1161A",
+            "etiquetes": [
+                "Introductòria",
+                "Avançada",
+                "Teòrica"
+            ],
+            "competencies": [
+                "Ètica professional"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0030",
+            "nom": "Fonaments de Sociologia III",
+            "codi": "NK0030",
+            "descripcio": "Es basa en casos pràctics documentats a Ny Sar.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Evolució històrica de la disciplina a Mines of Moria.",
+            "idFacultat": "F-001",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 88,
+            "dataInici": "2022-02-02",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/0SP70JWWOK.jpg",
+            "colorIdentificador": "#7F2DE5",
+            "etiquetes": [],
+            "competencies": [
+                "Treball en equip"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0031",
+            "nom": "Tècniques d'Alquímia III",
+            "codi": "IN0031",
+            "descripcio": "Es basa en casos pràctics documentats a Tulune.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Lectura crítica de textos atribuïts a Thrace.",
+            "idFacultat": "F-017",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 57,
+            "dataInici": "2023-02-07",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9Z7XRBK4N5.jpg",
+            "colorIdentificador": "#1EF633",
+            "etiquetes": [
+                "Interdisciplinària"
+            ],
+            "competencies": [],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0032",
+            "nom": "Pràctica de Xarxes II",
+            "codi": "JV0032",
+            "descripcio": "Revisa els autors clàssics, des de Ismene fins a l'actualitat.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-012",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 45,
+            "dataInici": "2021-02-10",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/C4001BDB1C.jpg",
+            "colorIdentificador": "#F52184",
+            "etiquetes": [
+                "Treball de camp",
+                "Avançada"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Comunicació oral",
+                "Recerca"
+            ],
+            "observacions": "Inclou una sortida de camp a Chroyane.",
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0033",
+            "nom": "Metodologia de Dibuix I",
+            "codi": "OW0033",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Evolució històrica de la disciplina a Mirkwood. Unitat inicial: conceptes fonamentals i terminologia. Aplicacions a cartografia.",
+            "idFacultat": "F-011",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 3,
+            "dificultat": 56,
+            "dataInici": "2025-02-01",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/D8RFKPCP0G.jpg",
+            "colorIdentificador": "#21A6CF",
+            "etiquetes": [
+                "Introductòria",
+                "Optativa destacada",
+                "Interdisciplinària"
+            ],
+            "competencies": [
+                "Comunicació escrita"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0034",
+            "nom": "Principis de Microbiologia II",
+            "codi": "EV0034",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Aplicacions a astronomia. Aplicacions a dret.",
+            "idFacultat": "F-016",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 2,
+            "dificultat": 49,
+            "dataInici": "2025-02-06",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/NYW89JV2DL.jpg",
+            "colorIdentificador": "#CD90EF",
+            "etiquetes": [
+                "Optativa destacada",
+                "Interdisciplinària",
+                "Laboratori"
+            ],
+            "competencies": [
+                "Pensament crític",
+                "Ètica professional"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0035",
+            "nom": "Metodologia de Pedagogia I",
+            "codi": "ZD0035",
+            "descripcio": "Es basa en casos pràctics documentats a Fen Aspra.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Disseny i desenvolupament d'un projecte final. Aplicacions a arquitectura.",
+            "idFacultat": "F-011",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 94,
+            "dataInici": "2022-09-08",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/GTWPBBTRRN.jpg",
+            "colorIdentificador": "#E62A60",
+            "etiquetes": [
+                "Interdisciplinària",
+                "Recerca",
+                "Laboratori"
+            ],
+            "competencies": [
+                "Ètica professional"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0036",
+            "nom": "Teoria d'Àlgebra II",
+            "codi": "BQ0036",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en cartografia.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-019",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 2,
+            "dataInici": "2025-09-10",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3CNOEZPLFX.jpg",
+            "colorIdentificador": "#E8F31A",
+            "etiquetes": [],
+            "competencies": [
+                "Treball en equip",
+                "Resolució de problemes",
+                "Autonomia"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0037",
+            "nom": "Laboratori de Dret Civil I",
+            "codi": "LA0037",
+            "descripcio": "Revisa els autors clàssics, des de Caeneus fins a l'actualitat.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Evolució històrica de la disciplina a Anchor. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-020",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 4,
+            "dificultat": 95,
+            "dataInici": "2024-09-03",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/6XANS2384I.jpg",
+            "colorIdentificador": "#563E4C",
+            "etiquetes": [
+                "Optativa destacada",
+                "Avançada"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Ètica professional",
+                "Recerca"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0038",
+            "nom": "Fonaments de Retòrica",
+            "codi": "HV0038",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Bag-End.",
+            "continguts": "Estudi de casos reals de Astapor. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-003",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 1,
+            "dificultat": 19,
+            "dataInici": "2024-02-11",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/FYEZGHNQVR.jpg",
+            "colorIdentificador": "#BC1253",
+            "etiquetes": [
+                "Avançada",
+                "Recerca"
+            ],
+            "competencies": [
+                "Comunicació escrita"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": [
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0039",
+            "nom": "Gestió de Pintura",
+            "codi": "YD0039",
+            "descripcio": "Revisa els autors clàssics, des de Petyr Frey fins a l'actualitat.",
+            "continguts": "Estudi de casos reals de Chroyane. Evolució històrica de la disciplina a Port Ambre.",
+            "idFacultat": "F-018",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 57,
+            "dataInici": "2025-09-11",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/RXY5YRZYUE.jpg",
+            "colorIdentificador": "#8B6C6B",
+            "etiquetes": [
+                "Interdisciplinària",
+                "Recerca",
+                "Optativa destacada"
+            ],
+            "competencies": [],
+            "observacions": "Es recomana tenir un nivell mitjà d'anglès.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0040",
+            "nom": "Pràctica d'Ètica II",
+            "codi": "EE0040",
+            "descripcio": "Es basa en casos pràctics documentats a Green Fields.",
+            "continguts": "Estudi de casos reals de Oros. Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-010",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 1,
+            "dificultat": 2,
+            "dataInici": "2025-09-03",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/52LHZAYJRB.jpg",
+            "colorIdentificador": "#2D5BC3",
+            "etiquetes": [
+                "Laboratori",
+                "Recerca"
+            ],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0041",
+            "nom": "Taller d'Anatomia",
+            "codi": "DO0041",
+            "descripcio": "Es basa en casos pràctics documentats a Bodrog.",
+            "continguts": "Evolució històrica de la disciplina a Puigdefoc.",
+            "idFacultat": "F-008",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 2,
+            "dificultat": 30,
+            "dataInici": "2021-02-12",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/E8B93085D8.jpg",
+            "colorIdentificador": "#E3125F",
+            "etiquetes": [
+                "Avançada",
+                "Laboratori"
+            ],
+            "competencies": [
+                "Comunicació escrita",
+                "Autonomia",
+                "Recerca"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0042",
+            "nom": "Tècniques d'Hidràulica",
+            "codi": "OT0042",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Lectura crítica de textos atribuïts a Ciri. Evolució històrica de la disciplina a Rath Dínen. Unitat inicial: conceptes fonamentals i terminologia. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-015",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 1,
+            "dificultat": 19,
+            "dataInici": "2022-02-10",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/HDWDWONFBI.jpg",
+            "colorIdentificador": "#E649C3",
+            "etiquetes": [
+                "Avançada",
+                "Pràctica"
+            ],
+            "competencies": [
+                "Pensament crític",
+                "Treball en equip"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0043",
+            "nom": "Taller de Sociologia II",
+            "codi": "NF0043",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Kozanset.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Unitat inicial: conceptes fonamentals i terminologia. Aplicacions a dret. Aplicacions a filosofia.",
+            "idFacultat": "F-007",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 1,
+            "dificultat": 18,
+            "dataInici": "2023-02-09",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3KMIS07MEV.jpg",
+            "colorIdentificador": "#ED0740",
+            "etiquetes": [
+                "Interdisciplinària",
+                "Introductòria",
+                "Pràctica"
+            ],
+            "competencies": [],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0044",
+            "nom": "Tècniques de Genètica III",
+            "codi": "CC0044",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Aplicacions a astronomia. Evolució històrica de la disciplina a Maglor's Gap. Aplicacions a medicina.",
+            "idFacultat": "F-007",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 91,
+            "dataInici": "2024-02-01",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/4BR2JDSSA1.jpg",
+            "colorIdentificador": "#6B32A9",
+            "etiquetes": [
+                "Introductòria"
+            ],
+            "competencies": [
+                "Pensament crític",
+                "Comunicació escrita",
+                "Recerca"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0045",
+            "nom": "Seminari de Màrqueting II",
+            "codi": "BZ0045",
+            "descripcio": "Revisa els autors clàssics, des de Clytemnestra fins a l'actualitat.",
+            "continguts": "Lectura crítica de textos atribuïts a Daedalus. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-003",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 3,
+            "dificultat": 68,
+            "dataInici": "2023-09-09",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9CQ2GDORNQ.jpg",
+            "colorIdentificador": "#835A48",
+            "etiquetes": [
+                "Treball de camp",
+                "Optativa destacada",
+                "Avançada"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Autonomia",
+                "Recerca"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0046",
+            "nom": "Anàlisi de Bioquímica I",
+            "codi": "VC0046",
+            "descripcio": "Es basa en casos pràctics documentats a High Pass.",
+            "continguts": "Aplicacions a enginyeria de setges. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-019",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 1,
+            "dificultat": 5,
+            "dataInici": "2022-09-04",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ZMINJHNLV1.jpg",
+            "colorIdentificador": "#716177",
+            "etiquetes": [],
+            "competencies": [
+                "Comunicació oral",
+                "Recerca"
+            ],
+            "observacions": "Inclou una sortida de camp a Kambria.",
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0047",
+            "nom": "Taller de Sociologia III",
+            "codi": "FL0047",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Mètodes quantitatius i anàlisi de resultats. Evolució històrica de la disciplina a Castel Ravello.",
+            "idFacultat": "F-007",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 2,
+            "dificultat": 42,
+            "dataInici": "2022-09-09",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/Y74AX3CEUY.jpg",
+            "colorIdentificador": "#D543AE",
+            "etiquetes": [
+                "Teòrica"
+            ],
+            "competencies": [
+                "Comunicació escrita",
+                "Recerca"
+            ],
+            "observacions": "L'avaluació continuada és obligatòria.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0048",
+            "nom": "Fonaments de Composició Musical",
+            "codi": "VR0048",
+            "descripcio": "Es basa en casos pràctics documentats a Goblin Gate.",
+            "continguts": "Evolució històrica de la disciplina a Samyrian. Estudi de casos reals de Tulune.",
+            "idFacultat": "F-002",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 4,
+            "dificultat": 100,
+            "dataInici": "2025-02-14",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/1OBXVC1ARF.jpg",
+            "colorIdentificador": "#05220D",
+            "etiquetes": [
+                "Avançada",
+                "Teòrica"
+            ],
+            "competencies": [
+                "Comunicació escrita"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0049",
+            "nom": "Metodologia de Xarxes III",
+            "codi": "IR0049",
+            "descripcio": "Revisa els autors clàssics, des de Amymone fins a l'actualitat.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Estudi de casos reals de Mantarys. Lectura crítica de textos atribuïts a Joachim de Wett.",
+            "idFacultat": "F-001",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 2,
+            "dificultat": 27,
+            "dataInici": "2024-02-13",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/Q16N4S7W40.jpg",
+            "colorIdentificador": "#F141F7",
+            "etiquetes": [
+                "Bilingüe"
+            ],
+            "competencies": [
+                "Resolució de problemes",
+                "Recerca",
+                "Competència digital"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0050",
+            "nom": "Taller de Lògica I",
+            "codi": "HP0050",
+            "descripcio": "Revisa els autors clàssics, des de Tibor Eggebracht fins a l'actualitat.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Mètodes quantitatius i anàlisi de resultats. Aplicacions a astronomia.",
+            "idFacultat": "F-014",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 1,
+            "dificultat": 19,
+            "dataInici": "2022-02-04",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/DGF2LFZ6JJ.jpg",
+            "colorIdentificador": "#AD0AD9",
+            "etiquetes": [
+                "Bilingüe",
+                "Introductòria"
+            ],
+            "competencies": [
+                "Comunicació escrita",
+                "Competència digital"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0051",
+            "nom": "Seminari de Genètica",
+            "codi": "RF0051",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Evolució històrica de la disciplina a Rocaferrera. Lectura crítica de textos atribuïts a Caeneus.",
+            "idFacultat": "F-007",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 4,
+            "dificultat": 87,
+            "dataInici": "2023-09-08",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/HECYA5SP1L.jpg",
+            "colorIdentificador": "#5894CA",
+            "etiquetes": [],
+            "competencies": [
+                "Lideratge"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0052",
+            "nom": "Taller de Pintura",
+            "codi": "OX0052",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Aplicacions a enginyeria de setges. Evolució històrica de la disciplina a Northmoor.",
+            "idFacultat": "F-004",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 4,
+            "dificultat": 85,
+            "dataInici": "2025-09-06",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/NAOWFGI5EF.jpg",
+            "colorIdentificador": "#CC1B3F",
+            "etiquetes": [
+                "Recerca",
+                "Teòrica"
+            ],
+            "competencies": [
+                "Autonomia",
+                "Ètica professional",
+                "Competència digital"
+            ],
+            "observacions": "Es recomana tenir un nivell mitjà d'anglès.",
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0053",
+            "nom": "Taller de Càlcul",
+            "codi": "CX0053",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en medicina.",
+            "continguts": "Evolució històrica de la disciplina a Vallboira.",
+            "idFacultat": "F-016",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 19,
+            "dataInici": "2025-09-03",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/S059QDGBOG.jpg",
+            "colorIdentificador": "#4BEF8B",
+            "etiquetes": [
+                "Teòrica",
+                "Avançada"
+            ],
+            "competencies": [
+                "Autonomia",
+                "Recerca"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0054",
+            "nom": "Principis de Pedagogia",
+            "codi": "ZM0054",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en enginyeria de setges.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Estudi de casos reals de Coll de Cendra. Lectura crítica de textos atribuïts a Aglaïs.",
+            "idFacultat": "F-012",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 3,
+            "dificultat": 67,
+            "dataInici": "2022-09-04",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/1QW7GWTYFF.jpg",
+            "colorIdentificador": "#118309",
+            "etiquetes": [
+                "Laboratori",
+                "Bilingüe"
+            ],
+            "competencies": [],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0055",
+            "nom": "Història d'Història Medieval I",
+            "codi": "CT0055",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Lectura crítica de textos atribuïts a Hercules.",
+            "idFacultat": "F-006",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 2,
+            "dificultat": 28,
+            "dataInici": "2025-02-14",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ANC5ACJ7V0.jpg",
+            "colorIdentificador": "#899303",
+            "etiquetes": [
+                "Teòrica",
+                "Treball de camp",
+                "Laboratori"
+            ],
+            "competencies": [
+                "Lideratge"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0056",
+            "nom": "Seminari de Robòtica III",
+            "codi": "LY0056",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-006",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 3,
+            "dificultat": 51,
+            "dataInici": "2021-09-01",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/CN63QSUO8C.jpg",
+            "colorIdentificador": "#4DC975",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": "Inclou una sortida de camp a Kozanset.",
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0057",
+            "nom": "Principis de Lingüística II",
+            "codi": "LR0057",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Great River.",
+            "continguts": "Aplicacions a arquitectura. Estudi de casos reals de White Bridge. Lectura crítica de textos atribuïts a Skjall.",
+            "idFacultat": "F-013",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 2,
+            "dificultat": 29,
+            "dataInici": "2025-09-13",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/0SP70JWWOK.jpg",
+            "colorIdentificador": "#84D231",
+            "etiquetes": [
+                "Laboratori",
+                "Optativa destacada"
+            ],
+            "competencies": [
+                "Autonomia",
+                "Lideratge"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0058",
+            "nom": "Taller d'Ètica I",
+            "codi": "GB0058",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals.",
+            "idFacultat": "F-014",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 4,
+            "dificultat": 78,
+            "dataInici": "2022-09-01",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9Z7XRBK4N5.jpg",
+            "colorIdentificador": "#0B24C5",
+            "etiquetes": [],
+            "competencies": [
+                "Treball en equip",
+                "Autonomia",
+                "Competència digital"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0059",
+            "nom": "Anàlisi de Càlcul",
+            "codi": "ML0059",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Estanyfosc.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Estudi de casos reals de Vallboira.",
+            "idFacultat": "F-018",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 2,
+            "dificultat": 39,
+            "dataInici": "2023-02-05",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/C4001BDB1C.jpg",
+            "colorIdentificador": "#20784C",
+            "etiquetes": [
+                "Recerca",
+                "Optativa destacada"
+            ],
+            "competencies": [],
+            "observacions": "L'avaluació continuada és obligatòria.",
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0060",
+            "nom": "Tècniques d'Electrònica III",
+            "codi": "UP0060",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-009",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 1,
+            "dificultat": 14,
+            "dataInici": "2024-09-09",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/D8RFKPCP0G.jpg",
+            "colorIdentificador": "#FC9E75",
+            "etiquetes": [
+                "Laboratori",
+                "Treball de camp",
+                "Bilingüe"
+            ],
+            "competencies": [
+                "Resolució de problemes",
+                "Lideratge",
+                "Ètica professional"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0061",
+            "nom": "Taller de Xarxes II",
+            "codi": "RN0061",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Falkreath.",
+            "continguts": "Evolució històrica de la disciplina a Dawnstar. Unitat inicial: conceptes fonamentals i terminologia. Estudi de casos reals de Razwan.",
+            "idFacultat": "F-009",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 91,
+            "dataInici": "2021-09-02",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/NYW89JV2DL.jpg",
+            "colorIdentificador": "#880EC3",
+            "etiquetes": [],
+            "competencies": [
+                "Autonomia"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0062",
+            "nom": "Laboratori de Psicologia III",
+            "codi": "LL0062",
+            "descripcio": "Es basa en casos pràctics documentats a Vallboira.",
+            "continguts": "Aplicacions a arquitectura. Mètodes quantitatius i anàlisi de resultats. Evolució històrica de la disciplina a Warning beacons of Gondor.",
+            "idFacultat": "F-001",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 3,
+            "dificultat": 66,
+            "dataInici": "2023-02-08",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/GTWPBBTRRN.jpg",
+            "colorIdentificador": "#A67BC6",
+            "etiquetes": [
+                "Recerca",
+                "Treball de camp"
+            ],
+            "competencies": [
+                "Pensament crític",
+                "Comunicació oral",
+                "Resolució de problemes"
+            ],
+            "observacions": "Es recomana tenir un nivell mitjà d'anglès.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0063",
+            "nom": "Anàlisi de Paleografia III",
+            "codi": "YV0063",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en filosofia.",
+            "continguts": "Lectura crítica de textos atribuïts a Arachne. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-016",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 49,
+            "dataInici": "2023-09-13",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3CNOEZPLFX.jpg",
+            "colorIdentificador": "#F75A76",
+            "etiquetes": [],
+            "competencies": [
+                "Comunicació escrita",
+                "Ètica professional"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0064",
+            "nom": "Metodologia de Filosofia II",
+            "codi": "LY0064",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en astronomia.",
+            "continguts": "Evolució històrica de la disciplina a Bridge of Khazad-dûm. Aplicacions a enginyeria de setges.",
+            "idFacultat": "F-014",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 3,
+            "dificultat": 64,
+            "dataInici": "2022-09-06",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/6XANS2384I.jpg",
+            "colorIdentificador": "#9890B6",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0065",
+            "nom": "Fonaments de Xarxes I",
+            "codi": "LG0065",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-017",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 51,
+            "dataInici": "2021-02-01",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/FYEZGHNQVR.jpg",
+            "colorIdentificador": "#77E4E3",
+            "etiquetes": [
+                "Pràctica",
+                "Treball de camp"
+            ],
+            "competencies": [
+                "Resolució de problemes"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0066",
+            "nom": "Principis de Pedagogia II",
+            "codi": "LU0066",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en filosofia.",
+            "continguts": "Estudi de casos reals de Utumno.",
+            "idFacultat": "F-006",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 3,
+            "dificultat": 68,
+            "dataInici": "2025-02-03",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/RXY5YRZYUE.jpg",
+            "colorIdentificador": "#57907F",
+            "etiquetes": [
+                "Optativa destacada",
+                "Avançada"
+            ],
+            "competencies": [
+                "Autonomia"
+            ],
+            "observacions": "Es recomana tenir un nivell mitjà d'anglès.",
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0067",
+            "nom": "Laboratori de Disseny Gràfic II",
+            "codi": "ZB0067",
+            "descripcio": "Revisa els autors clàssics, des de Ermion fins a l'actualitat.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Estudi de casos reals de Rivendell.",
+            "idFacultat": "F-020",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 2,
+            "dificultat": 41,
+            "dataInici": "2022-09-03",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/52LHZAYJRB.jpg",
+            "colorIdentificador": "#0E4E34",
+            "etiquetes": [
+                "Pràctica",
+                "Interdisciplinària"
+            ],
+            "competencies": [
+                "Pensament crític"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0068",
+            "nom": "Història de Comptabilitat I",
+            "codi": "EK0068",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Evolució històrica de la disciplina a Riverwood. Lectura crítica de textos atribuïts a Willam. Estudi de casos reals de White Harbor.",
+            "idFacultat": "F-002",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 2,
+            "dificultat": 41,
+            "dataInici": "2022-02-02",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/E8B93085D8.jpg",
+            "colorIdentificador": "#FBAD80",
+            "etiquetes": [],
+            "competencies": [
+                "Pensament crític"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0069",
+            "nom": "Principis de Dibuix",
+            "codi": "HI0069",
+            "descripcio": "Es basa en casos pràctics documentats a Bridge of Khazad-dûm.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Aplicacions a arquitectura. Aplicacions a enginyeria de setges.",
+            "idFacultat": "F-005",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 4,
+            "dificultat": 99,
+            "dataInici": "2024-09-03",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/HDWDWONFBI.jpg",
+            "colorIdentificador": "#DDAEBE",
+            "etiquetes": [
+                "Optativa destacada",
+                "Laboratori"
+            ],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0070",
+            "nom": "Taller de Xarxes III",
+            "codi": "XK0070",
+            "descripcio": "Es basa en casos pràctics documentats a Qohor.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Evolució històrica de la disciplina a River Running. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-012",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 68,
+            "dataInici": "2021-09-12",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3KMIS07MEV.jpg",
+            "colorIdentificador": "#E4768D",
+            "etiquetes": [],
+            "competencies": [
+                "Treball en equip",
+                "Comunicació oral",
+                "Competència digital"
+            ],
+            "observacions": "L'avaluació continuada és obligatòria.",
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0071",
+            "nom": "Anàlisi d'Arqueologia",
+            "codi": "KC0071",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en astronomia.",
+            "continguts": "Evolució històrica de la disciplina a Regions of the Shire.",
+            "idFacultat": "F-002",
+            "credits": 9.0,
+            "horesSetmanals": 6,
+            "curs": 1,
+            "dificultat": 14,
+            "dataInici": "2021-02-04",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/4BR2JDSSA1.jpg",
+            "colorIdentificador": "#AC5CC7",
+            "etiquetes": [
+                "Treball de camp"
+            ],
+            "competencies": [
+                "Comunicació escrita"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0072",
+            "nom": "Tècniques d'Història Medieval I",
+            "codi": "SR0072",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Long Marshes.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-007",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 2,
+            "dificultat": 40,
+            "dataInici": "2021-02-04",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9CQ2GDORNQ.jpg",
+            "colorIdentificador": "#5945D9",
+            "etiquetes": [
+                "Pràctica"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Resolució de problemes",
+                "Autonomia"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0073",
+            "nom": "Història de Cartografia I",
+            "codi": "HG0073",
+            "descripcio": "Revisa els autors clàssics, des de Chiggen fins a l'actualitat.",
+            "continguts": "Normativa, ètica i bones pràctiques professionals. Aplicacions a dret. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-009",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 4,
+            "dificultat": 91,
+            "dataInici": "2022-02-01",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ZMINJHNLV1.jpg",
+            "colorIdentificador": "#3A9947",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0074",
+            "nom": "Anàlisi de Comptabilitat",
+            "codi": "PR0074",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Estudi de casos reals de Carrock. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-005",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 2,
+            "dificultat": 46,
+            "dataInici": "2025-02-11",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/Y74AX3CEUY.jpg",
+            "colorIdentificador": "#1C74EA",
+            "etiquetes": [
+                "Optativa destacada",
+                "Pràctica",
+                "Introductòria"
+            ],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0075",
+            "nom": "Fonaments de Bases de Dades II",
+            "codi": "VZ0075",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Lectura crítica de textos atribuïts a Joachim de Wett. Evolució històrica de la disciplina a Old Ghis.",
+            "idFacultat": "F-018",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 1,
+            "dificultat": 21,
+            "dataInici": "2021-02-05",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/1OBXVC1ARF.jpg",
+            "colorIdentificador": "#DE789A",
+            "etiquetes": [],
+            "competencies": [
+                "Treball en equip",
+                "Ètica professional"
+            ],
+            "observacions": "Cal haver superat les assignatures del curs anterior.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0076",
+            "nom": "Taller de Robòtica",
+            "codi": "TC0076",
+            "descripcio": "Es basa en casos pràctics documentats a Land of the Necromancer.",
+            "continguts": "Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-011",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 1,
+            "dificultat": 16,
+            "dataInici": "2021-02-08",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/Q16N4S7W40.jpg",
+            "colorIdentificador": "#E71025",
+            "etiquetes": [
+                "Interdisciplinària",
+                "Treball de camp"
+            ],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0077",
+            "nom": "Tècniques d'Història Medieval II",
+            "codi": "UE0077",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Evolució històrica de la disciplina a Oldtown. Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-011",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 64,
+            "dataInici": "2021-02-10",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/DGF2LFZ6JJ.jpg",
+            "colorIdentificador": "#A4F9D8",
+            "etiquetes": [
+                "Laboratori"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Comunicació escrita",
+                "Autonomia"
+            ],
+            "observacions": "Inclou una sortida de camp a Green Dragon Inn.",
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0078",
+            "nom": "Teoria de Microbiologia I",
+            "codi": "CY0078",
+            "descripcio": "Es basa en casos pràctics documentats a Ykalon.",
+            "continguts": "Estudi de casos reals de Caelf. Unitat inicial: conceptes fonamentals i terminologia. Aplicacions a enginyeria de setges.",
+            "idFacultat": "F-006",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 1,
+            "dificultat": 18,
+            "dataInici": "2024-09-12",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/HECYA5SP1L.jpg",
+            "colorIdentificador": "#D3AF35",
+            "etiquetes": [
+                "Laboratori",
+                "Recerca"
+            ],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0079",
+            "nom": "Anàlisi d'Òptica",
+            "codi": "IV0079",
+            "descripcio": "Revisa els autors clàssics, des de Gormond Drumm fins a l'actualitat.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-015",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 4,
+            "dificultat": 76,
+            "dataInici": "2023-02-05",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/NAOWFGI5EF.jpg",
+            "colorIdentificador": "#03D043",
+            "etiquetes": [
+                "Pràctica"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Lideratge",
+                "Recerca"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0080",
+            "nom": "Taller de Lògica II",
+            "codi": "MO0080",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en enginyeria de setges.",
+            "continguts": "Aplicacions a alquímia. Evolució històrica de la disciplina a Chroyane. Lectura crítica de textos atribuïts a Hugor of the Hill. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-007",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 1,
+            "dificultat": 22,
+            "dataInici": "2022-02-14",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/S059QDGBOG.jpg",
+            "colorIdentificador": "#01E8F9",
+            "etiquetes": [
+                "Interdisciplinària",
+                "Recerca"
+            ],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0081",
+            "nom": "Seminari de Composició Musical III",
+            "codi": "TM0081",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Lectura crítica de textos atribuïts a Ajax.",
+            "idFacultat": "F-003",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 87,
+            "dataInici": "2022-02-01",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/1QW7GWTYFF.jpg",
+            "colorIdentificador": "#F38FF9",
+            "etiquetes": [],
+            "competencies": [
+                "Treball en equip",
+                "Autonomia"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0082",
+            "nom": "Gestió de Fotografia",
+            "codi": "PC0082",
+            "descripcio": "Es basa en casos pràctics documentats a Wilderland.",
+            "continguts": "Aplicacions a astronomia. Lectura crítica de textos atribuïts a Perseus.",
+            "idFacultat": "F-015",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 2,
+            "dificultat": 34,
+            "dataInici": "2025-09-01",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ANC5ACJ7V0.jpg",
+            "colorIdentificador": "#1D5CDC",
+            "etiquetes": [
+                "Laboratori"
+            ],
+            "competencies": [
+                "Lideratge"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0083",
+            "nom": "Taller de Dramatúrgia III",
+            "codi": "AR0083",
+            "descripcio": "Es basa en casos pràctics documentats a Solitude.",
+            "continguts": "Unitat inicial: conceptes fonamentals i terminologia. Estudi de casos reals de Crinfrid. Evolució històrica de la disciplina a Meereen.",
+            "idFacultat": "F-014",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 77,
+            "dataInici": "2021-09-06",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/CN63QSUO8C.jpg",
+            "colorIdentificador": "#45C638",
+            "etiquetes": [
+                "Recerca"
+            ],
+            "competencies": [
+                "Pensament crític",
+                "Ètica professional"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0084",
+            "nom": "Metodologia d'Astronomia II",
+            "codi": "AL0084",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Tignus.",
+            "continguts": "Evolució històrica de la disciplina a Murivel.",
+            "idFacultat": "F-007",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 2,
+            "dataInici": "2023-02-03",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/0SP70JWWOK.jpg",
+            "colorIdentificador": "#264BFB",
+            "etiquetes": [
+                "Optativa destacada",
+                "Interdisciplinària",
+                "Bilingüe"
+            ],
+            "competencies": [
+                "Ètica professional",
+                "Competència digital"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0085",
+            "nom": "Teoria de Termodinàmica I",
+            "codi": "VL0085",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-018",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 4,
+            "dificultat": 92,
+            "dataInici": "2024-09-11",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9Z7XRBK4N5.jpg",
+            "colorIdentificador": "#D22C14",
+            "etiquetes": [
+                "Bilingüe"
+            ],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0086",
+            "nom": "Taller de Sociologia I",
+            "codi": "XB0086",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Betony.",
+            "continguts": "Lectura crítica de textos atribuïts a Cassiopeia. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-012",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 2,
+            "dificultat": 49,
+            "dataInici": "2022-02-13",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/C4001BDB1C.jpg",
+            "colorIdentificador": "#4B4ADA",
+            "etiquetes": [
+                "Teòrica",
+                "Avançada"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Lideratge"
+            ],
+            "observacions": "L'avaluació continuada és obligatòria.",
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0087",
+            "nom": "Teoria de Literatura I",
+            "codi": "OE0087",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Dun Dâre.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-003",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 4,
+            "dificultat": 88,
+            "dataInici": "2022-02-02",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/D8RFKPCP0G.jpg",
+            "colorIdentificador": "#9896E4",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0088",
+            "nom": "Fonaments de Microeconomia I",
+            "codi": "HR0088",
+            "descripcio": "Es basa en casos pràctics documentats a Rorikstead.",
+            "continguts": "Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-017",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 39,
+            "dataInici": "2022-02-12",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/NYW89JV2DL.jpg",
+            "colorIdentificador": "#7FFC61",
+            "etiquetes": [
+                "Optativa destacada",
+                "Pràctica"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Comunicació escrita",
+                "Recerca"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0089",
+            "nom": "Història de Microbiologia",
+            "codi": "BR0089",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Lonely Mountain.",
+            "continguts": "Disseny i desenvolupament d'un projecte final. Evolució històrica de la disciplina a Vallboira.",
+            "idFacultat": "F-015",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 51,
+            "dataInici": "2025-02-10",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/GTWPBBTRRN.jpg",
+            "colorIdentificador": "#9D845B",
+            "etiquetes": [
+                "Avançada"
+            ],
+            "competencies": [
+                "Competència digital"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0090",
+            "nom": "Metodologia de Retòrica II",
+            "codi": "JK0090",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Lectura crítica de textos atribuïts a Tommen Costayne. Estudi de casos reals de Estanyfosc. Normativa, ètica i bones pràctiques professionals. Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-002",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 31,
+            "dataInici": "2025-02-05",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3CNOEZPLFX.jpg",
+            "colorIdentificador": "#953EE9",
+            "etiquetes": [
+                "Avançada",
+                "Bilingüe",
+                "Pràctica"
+            ],
+            "competencies": [
+                "Treball en equip",
+                "Autonomia",
+                "Competència digital"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES"
+            ]
+        },
+        {
+            "id": "A0091",
+            "nom": "Laboratori de Farmacologia",
+            "codi": "FN0091",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Sarn Ford.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Unitat inicial: conceptes fonamentals i terminologia. Lectura crítica de textos atribuïts a Simon Toyne.",
+            "idFacultat": "F-012",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 9,
+            "dataInici": "2021-09-12",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/6XANS2384I.jpg",
+            "colorIdentificador": "#F1930E",
+            "etiquetes": [
+                "Recerca",
+                "Laboratori",
+                "Bilingüe"
+            ],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0092",
+            "nom": "Tècniques d'Òptica I",
+            "codi": "MN0092",
+            "descripcio": "Connecta la teoria amb les pràctiques externes a Ilmen.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-019",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 68,
+            "dataInici": "2021-02-04",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/FYEZGHNQVR.jpg",
+            "colorIdentificador": "#5B7A18",
+            "etiquetes": [
+                "Pràctica",
+                "Teòrica"
+            ],
+            "competencies": [],
+            "observacions": "Es recomana tenir un nivell mitjà d'anglès.",
+            "caracteristiques": []
+        },
+        {
+            "id": "A0093",
+            "nom": "Fonaments de Literatura",
+            "codi": "TY0093",
+            "descripcio": "Revisa els autors clàssics, des de Pandion fins a l'actualitat.",
+            "continguts": "Lectura crítica de textos atribuïts a Margarita Laux-Antille. Disseny i desenvolupament d'un projecte final. Mètodes quantitatius i anàlisi de resultats.",
+            "idFacultat": "F-003",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 3,
+            "dificultat": 67,
+            "dataInici": "2021-09-14",
+            "modalitat": "EN_LINIA",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/RXY5YRZYUE.jpg",
+            "colorIdentificador": "#3182EC",
+            "etiquetes": [
+                "Optativa destacada",
+                "Pràctica"
+            ],
+            "competencies": [
+                "Treball en equip"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0094",
+            "nom": "Metodologia d'Hidràulica II",
+            "codi": "BN0094",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Lectura crítica de textos atribuïts a Perseus.",
+            "idFacultat": "F-009",
+            "credits": 4.5,
+            "horesSetmanals": 3,
+            "curs": 2,
+            "dificultat": 37,
+            "dataInici": "2021-09-13",
+            "modalitat": "DUAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/52LHZAYJRB.jpg",
+            "colorIdentificador": "#B56939",
+            "etiquetes": [
+                "Recerca",
+                "Optativa destacada"
+            ],
+            "competencies": [
+                "Comunicació oral",
+                "Ètica professional",
+                "Competència digital"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0095",
+            "nom": "Gestió d'Astronomia II",
+            "codi": "LU0095",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en filosofia.",
+            "continguts": "Estudi de casos reals de Lothlorièn.",
+            "idFacultat": "F-006",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 4,
+            "dificultat": 97,
+            "dataInici": "2024-09-13",
+            "modalitat": "SEMIPRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/E8B93085D8.jpg",
+            "colorIdentificador": "#1A2776",
+            "etiquetes": [
+                "Pràctica",
+                "Optativa destacada"
+            ],
+            "competencies": [
+                "Comunicació escrita",
+                "Lideratge",
+                "Recerca"
+            ],
+            "observacions": "Places limitades a causa de la capacitat de l'aula.",
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL",
+                "PRESENTACIONS"
+            ]
+        },
+        {
+            "id": "A0096",
+            "nom": "Tècniques de Psicologia",
+            "codi": "VD0096",
+            "descripcio": "Aprofundeix en els mètodes de treball i la recerca en medicina.",
+            "continguts": "Estudi de casos reals de East Road. Disseny i desenvolupament d'un projecte final. Lectura crítica de textos atribuïts a Vilgefortz. Normativa, ètica i bones pràctiques professionals.",
+            "idFacultat": "F-015",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 2,
+            "dificultat": 42,
+            "dataInici": "2022-09-13",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 4.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/HDWDWONFBI.jpg",
+            "colorIdentificador": "#5C5FA8",
+            "etiquetes": [],
+            "competencies": [],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE"
+            ]
+        },
+        {
+            "id": "A0097",
+            "nom": "Principis de Sociologia II",
+            "codi": "SK0097",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-001",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 1,
+            "dificultat": 7,
+            "dataInici": "2025-02-11",
+            "modalitat": "EN_LINIA",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 4.5,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/3KMIS07MEV.jpg",
+            "colorIdentificador": "#6EE0E1",
+            "etiquetes": [],
+            "competencies": [
+                "Competència digital"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0098",
+            "nom": "Principis d'Història Medieval II",
+            "codi": "PG0098",
+            "descripcio": "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+            "continguts": "Disseny i desenvolupament d'un projecte final.",
+            "idFacultat": "F-018",
+            "credits": 12.0,
+            "horesSetmanals": 8,
+            "curs": 3,
+            "dificultat": 56,
+            "dataInici": "2022-09-12",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/4BR2JDSSA1.jpg",
+            "colorIdentificador": "#7C5FDF",
+            "etiquetes": [],
+            "competencies": [
+                "Comunicació escrita",
+                "Autonomia",
+                "Lideratge"
+            ],
+            "observacions": null,
+            "caracteristiques": []
+        },
+        {
+            "id": "A0099",
+            "nom": "Tècniques de Pedagogia II",
+            "codi": "TT0099",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Lectura crítica de textos atribuïts a Skinner. Evolució històrica de la disciplina a Ghelibol. Unitat inicial: conceptes fonamentals i terminologia.",
+            "idFacultat": "F-006",
+            "credits": 3.0,
+            "horesSetmanals": 2,
+            "curs": 2,
+            "dificultat": 33,
+            "dataInici": "2025-09-07",
+            "modalitat": "PRESENCIAL",
+            "obligatoria": true,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/9CQ2GDORNQ.jpg",
+            "colorIdentificador": "#1B38F8",
+            "etiquetes": [
+                "Treball de camp",
+                "Interdisciplinària"
+            ],
+            "competencies": [
+                "Comunicació oral"
+            ],
+            "observacions": "Inclou una sortida de camp a Wayrest.",
+            "caracteristiques": [
+                "PROJECTE",
+                "PRACTIQUES",
+                "TREBALL_GRUPAL"
+            ]
+        },
+        {
+            "id": "A0100",
+            "nom": "Tècniques d'Òptica II",
+            "codi": "ZU0100",
+            "descripcio": "Prepara l'estudiant per resoldre problemes reals amb autonomia.",
+            "continguts": "Mètodes quantitatius i anàlisi de resultats. Unitat inicial: conceptes fonamentals i terminologia. Normativa, ètica i bones pràctiques professionals.",
+            "idFacultat": "F-006",
+            "credits": 6.0,
+            "horesSetmanals": 4,
+            "curs": 3,
+            "dificultat": 75,
+            "dataInici": "2023-09-13",
+            "modalitat": "DUAL",
+            "obligatoria": false,
+            "notaMinimaAprovacio": 5.0,
+            "imatge": "https://cdn.stocksnap.io/img-thumbs/960w/ZMINJHNLV1.jpg",
+            "colorIdentificador": "#D3F72D",
+            "etiquetes": [
+                "Interdisciplinària",
+                "Introductòria"
+            ],
+            "competencies": [
+                "Lideratge"
+            ],
+            "observacions": null,
+            "caracteristiques": [
+                "PROJECTE",
+                "TREBALL_GRUPAL"
+            ]
+        }
+    ]
+}
