@@ -39,13 +39,13 @@
 | Menú principal + navegación             | `navegacio/HostNavegacio`, `PantallaInici`       |                                                 |
 | Cargar datos de un JSON                 | `dades/`, `model/`, `PantallaDeComprovacio`      |                                                 |
 
-Para probar una sola maqueta, en `MainActivity` deja solo: `setContent { XuletaTheme { MaquetaFormulari() } }`.
+Para probar una sola maqueta, en `MainActivity` deja solo: `setContent { ExamenTheme { MaquetaFormulari() } }`.
 
-El código de los anexos va sin `import` ni previews: están completos en el proyecto (en Android Studio, Alt+Enter).
+Los anexos llevan cada fichero entero (`package`, `import` y previews): pégalos tal cual en la carpeta que indica el título. Falta solo `res/raw/dades.json` (está en el proyecto).
 
 ## 2. Crear el proyecto: plugins y librerías
 
-Android Studio → New Project → Empty Activity → Minimum SDK 28 → Build configuration language: Kotlin DSL. Ya trae Compose y Material 3. Después añade lo que te haga falta y pulsa Sync Now.
+Android Studio → New Project → Empty Activity → Name: Examen · Package name: cat.montilivi.examen (así pegas los ficheros sin tocarlos) → Minimum SDK 28 → Build configuration language: Kotlin DSL. Ya trae Compose y Material 3. Después añade lo que te haga falta y pulsa Sync Now.
 
 ### Los 3 plugins
 
@@ -122,7 +122,7 @@ implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
 
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />   <!-- antes de <application> -->
-<application android:name=".XuletaApplication" ...>             <!-- si usas clase Application -->
+<application android:name=".ExamenApplication" ...>             <!-- si usas clase Application -->
 ```
 
 ## 3. Gradle completo que ya compila (para copiar)
@@ -217,7 +217,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            XuletaTheme {
+            ExamenTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     PantallaDeComprovacio(innerPadding)   // ¡usa siempre el padding!
                 }
@@ -230,6 +230,17 @@ class MainActivity : ComponentActivity() {
 ### Scaffold con barra superior
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+
 /**
  * QUÉ ES: Scaffold reutilizable con TopAppBar.
  * SE USA: Recibe composables como parámetro (slots).
@@ -351,7 +362,7 @@ La pantalla no recibe el NavController: recibe lambdas `onClickX: () -> Unit`.
 | 1        | Fichero JSON                                                                     | `res/raw/dades.json`    |
 | 2        | `@Serializable data class` con los mismos nombres que las claves                 | `model/`                |
 | 3        | `interface` con funciones `suspend` + implementación que lee el fichero          | `dades/`                |
-| 4        | Clase `Application` con `val repositori by lazy` + `android:name` en el manifest | `XuletaApplication`     |
+| 4        | Clase `Application` con `val repositori by lazy` + `android:name` en el manifest | `ExamenApplication`     |
 | 5        | `LaunchedEffect(Unit)` que carga y guarda en un estado; mientras, 'Carregant...' | `PantallaDeComprovacio` |
 | Previews | Objetos fijos de muestra                                                         | `dades/DadesDeMostra`   |
 
@@ -361,7 +372,7 @@ val dades = Json { ignoreUnknownKeys = true }.decodeFromString<ConjuntDeDades>(t
 ```
 
 ```kotlin
-val repositori = (LocalContext.current.applicationContext as XuletaApplication).repositori
+val repositori = (LocalContext.current.applicationContext as ExamenApplication).repositori
 var linies by remember { mutableStateOf<List<Linia>?>(null) }
 LaunchedEffect(Unit) { linies = /* llamadas suspend al repositorio */ }
 ```
@@ -531,7 +542,7 @@ Calendar.getInstance().get(Calendar.DAY_OF_WEEK) - 1       // 0 = domingo
 @Preview(showBackground = true)                                // componente
 @Preview(showBackground = true, backgroundColor = 0xFF2D3142)  // componente sobre fondo oscuro
 @Composable
-fun XPreview() { XuletaTheme { X() } }     // una función por caso: normal, vacío, texto largo
+fun XPreview() { ExamenTheme { X() } }     // una función por caso: normal, vacío, texto largo
 ```
 
 ## 11. Código · Maquetas
@@ -539,6 +550,29 @@ fun XPreview() { XuletaTheme { X() } }     // una función por caso: normal, vac
 ### ui/maquetes/MaquetaCalculadora.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.maquetes
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import cat.montilivi.examen.composables.BotoNumero
+import cat.montilivi.examen.ui.theme.Fosc
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+import cat.montilivi.examen.ui.theme.ExamenTheme
+
 /**
  * QUÉ ES: Teclado de calculadora con pantalla arriba.
  * SE USA: Column/Row anidados repartidos con weight.
@@ -614,11 +648,61 @@ fun MaquetaCalculadora(){
         }
     }
 }
+
+@Preview(showSystemUi = true)
+@Composable
+fun MaquetaCalculadoraPreview(){
+    ExamenTheme(){
+        MaquetaCalculadora()
+    }
+}
 ```
 
 ### ui/maquetes/MaquetaDiccionari.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.maquetes
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.systemBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.R
+import cat.montilivi.examen.composables.CampAmbEtiqueta
+import cat.montilivi.examen.composables.ElementDiccionari
+import cat.montilivi.examen.dades.entrades
+import cat.montilivi.examen.ui.theme.Fosc
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+
 /**
  * QUÉ ES: Lista: seleccionar un elemento, verlo en los campos y borrarlo (añadir y editar no están hechos).
  * SE USA: LazyColumn + estado + selección por id.
@@ -723,11 +807,44 @@ fun MaquetaDiccionari() {
         }
     }
 }
+
+@Preview(showSystemUi = true)
+@Composable
+fun MaquetaDiccionariPreview() {
+    MaquetaDiccionari()
+}
 ```
 
 ### ui/maquetes/MaquetaDuesColumnes.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.maquetes
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.systemBarsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.R
+import cat.montilivi.examen.composables.DuesColumnesLayout
+import cat.montilivi.examen.dades.articles
+import cat.montilivi.examen.model.Article
+import cat.montilivi.examen.ui.theme.Fosc
+import cat.montilivi.examen.ui.theme.ExamenTheme
+
 /**
  * QUÉ ES: Título y artículos en dos columnas con scroll.
  * SE USA: Row con dos Column de weight(1f) dentro de un verticalScroll.
@@ -759,11 +876,45 @@ fun MaquetaDuesColumnes(
         DuesColumnesLayout(llistaArticles = llistaArticles)
     }
 }
+
+@Preview(showSystemUi = true)
+@Composable
+fun MaquetaDuesColumnesPreview() {
+    ExamenTheme {
+        MaquetaDuesColumnes()
+    }
+}
 ```
 
 ### ui/maquetes/MaquetaFilaBotons.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.maquetes
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.ui.theme.Fosc
+import cat.montilivi.examen.ui.theme.GrisClar
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+import cat.montilivi.examen.ui.theme.ExamenTheme
+
 /**
  * QUÉ ES: Tres botones iguales en una fila centrada.
  * SE USA: Box centrado + Row + weight(1f).
@@ -842,11 +993,47 @@ fun MaquetaFilaBotons() {
         }
     }
 }
+
+@Preview(showSystemUi = true)
+@Composable
+fun MaquetaFilaBotonsPreview(){
+    ExamenTheme(){
+        MaquetaFilaBotons()
+    }
+}
 ```
 
 ### ui/maquetes/MaquetaFormulari.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.maquetes
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.CheckboxDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.BotoEnviament
+import cat.montilivi.examen.composables.CampFormulari
+import cat.montilivi.examen.dades.colors
+import cat.montilivi.examen.ui.theme.Fosc
+import cat.montilivi.examen.ui.theme.GrisClar
+import cat.montilivi.examen.ui.theme.Taronja
+import cat.montilivi.examen.ui.theme.ExamenTheme
+
 /**
  * QUÉ ES: Formulario de contacto con campos, checkbox y botones.
  * SE USA: TextField, Checkbox y weight para dar más alto a un campo.
@@ -897,11 +1084,47 @@ fun MaquetaFormulari(){
         }
     }
 }
+
+@Preview(showSystemUi = true)
+@Composable
+fun MaquetaFormulariPreview(){
+    ExamenTheme(){
+        MaquetaFormulari()
+    }
+}
 ```
 
 ### ui/maquetes/MaquetaImatgeText.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.maquetes
+
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.R
+import cat.montilivi.examen.ui.theme.Fosc
+import cat.montilivi.examen.ui.theme.GrisClar
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+import cat.montilivi.examen.ui.theme.ExamenTheme
+
 /**
  * QUÉ ES: Imagen arriba y texto largo con scroll abajo.
  * SE USA: Image + painterResource + verticalScroll. Cambia los weight para repartir la altura.
@@ -950,11 +1173,53 @@ fun MaquetaImatgeText(){
         )
     }
 }
+
+@Preview(showSystemUi = true)
+@Composable
+fun MaquetaImatgeTextPreview(){
+    ExamenTheme(){
+        MaquetaImatgeText()
+    }
+}
 ```
 
 ### ui/maquetes/MaquetaMenuSeccions.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.maquetes
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.systemBarsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.R
+import cat.montilivi.examen.composables.DuesColumnesLayout
+import cat.montilivi.examen.composables.MenuSeccions
+import cat.montilivi.examen.dades.articles
+import cat.montilivi.examen.model.Article
+import cat.montilivi.examen.ui.theme.Fosc
+import cat.montilivi.examen.ui.theme.ExamenTheme
+
 /**
  * QUÉ ES: Menú horizontal de secciones fijo y contenido con scroll.
  * SE USA: horizontalScroll + índice seleccionado guardado con rememberSaveable.
@@ -1012,6 +1277,14 @@ fun MaquetaMenuSeccions(
         }
     }
 }
+
+@Preview(showSystemUi = true)
+@Composable
+fun MaquetaMenuSeccionsPreview() {
+    ExamenTheme {
+        MaquetaMenuSeccions()
+    }
+}
 ```
 
 ## 12. Código · Composables
@@ -1019,6 +1292,32 @@ fun MaquetaMenuSeccions(
 ### composables/Articles.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.dades.articles
+import cat.montilivi.examen.model.Article
+import cat.montilivi.examen.ui.theme.GrisClar
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+
 /**
  * QUÉ ES: Artículo, columna de artículos y reparto en dos columnas.
  * SE USA: Noticias, blogs, catálogos de texto.
@@ -1112,11 +1411,65 @@ fun ElementArticle(
         )
     }
 }
+
+@Preview(showBackground = true, backgroundColor = 0xFF4F5D75)
+@Composable
+fun ElementArticlePreview() {
+    ElementArticle(
+        article = Article(
+            id = 1,
+            titol = "ARTICLE 1",
+            text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor."
+        )
+    )
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF4F5D75)
+@Composable
+fun ElementArticleTextLlargPreview() {
+    ElementArticle(
+        article = Article(
+            id = 99,
+            titol = "ARTICLE AMB TEXT MOLT LLARG",
+            text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+        )
+    )
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF2D3142)
+@Composable
+fun ColumnaArticlesPreview() {
+    ColumnaArticles(
+        articles = articles.take(3)
+    )
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF2D3142)
+@Composable
+fun ColumnaArticlesBuidaPreview() {
+    ColumnaArticles(
+        articles = emptyList()
+    )
+}
 ```
 
 ### composables/BotoEnviament.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+
 /**
  * QUÉ ES: Botón ancho con los colores de la app.
  * SE USA: Confirmar / rechazar en formularios.
@@ -1144,6 +1497,20 @@ fun BotoEnviament(valor: String, modifier: Modifier = Modifier){
 ### composables/BotoNumero.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+
 /**
  * QUÉ ES: Botón cuadrado que llena su hueco.
  * SE USA: Teclados y rejillas; el tamaño se decide desde fuera con modifier.
@@ -1174,6 +1541,20 @@ fun BotoNumero(
 ### composables/CampAmbEtiqueta.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextField
+import androidx.compose.material3.TextFieldDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.dades.colors
+
 /**
  * QUÉ ES: Etiqueta + TextField stateless con máximo de 20 caracteres.
  * SE USA: Cuando el padre necesita leer y cambiar el texto.
@@ -1204,11 +1585,44 @@ fun CampAmbEtiqueta(
         )
     }
 }
+
+@Preview(showBackground = true, backgroundColor = 0xFF2B2B3F)
+@Composable
+fun CampAmbEtiquetaPreview() {
+    CampAmbEtiqueta("Paraula", "", {}, "Paraula (max 20 lletres)")
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF2B2B3F)
+@Composable
+fun CampAmbEtiquetaPlePreview() {
+    CampAmbEtiqueta("Traducció", "Sky blue and green", {}, "Paraula (max 20 lletres)")
+}
 ```
 
 ### composables/CampEdat.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ChildCare
+import androidx.compose.material.icons.filled.Elderly
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.dades.EtapaVida
+
 /**
  * QUÉ ES: Campo numérico con icono según la etapa de vida.
  * SE USA: Validación + Icon que cambia con un when.
@@ -1251,11 +1665,32 @@ fun CampEdat(
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun CampEdatPreview() {
+    CampEdat(
+        edatText = "80",
+        onEdatChange = {},
+        etapa = EtapaVida.ANCIA,
+        error = null
+    )
+}
 ```
 
 ### composables/CampFormulari.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextField
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+
 /**
  * QUÉ ES: TextField con placeholder que guarda su propio texto (stateful).
  * SE USA: Formularios rápidos en los que no necesitas leer el valor desde fuera.
@@ -1279,6 +1714,22 @@ fun CampFormulari(
 ### composables/CampNumero.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Error
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.tooling.preview.Preview
+
 /**
  * QUÉ ES: Campo numérico con icono de correcto/incorrecto.
  * SE USA: trailingIcon e isError.
@@ -1317,11 +1768,40 @@ fun CampNumero(
         modifier = modifier
     )
 }
+
+@Preview(showBackground = true)
+@Composable
+fun CampNumeroPreview() {
+    CampNumero(
+        text = "42",
+        onTextChange = {},
+        label = "Número de l'1 al 100",
+        correcte = true
+    )
+}
 ```
 
 ### composables/CampPreu.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Euro
+import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.dades.CategoriaPreu
+
 /**
  * QUÉ ES: Campo decimal con 1-3 iconos de euro.
  * SE USA: KeyboardType.Decimal y repeat().
@@ -1364,11 +1844,45 @@ fun CampPreu(
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun CampPreuPreview() {
+    CampPreu(
+        text = "37.50",
+        onTextChange = {},
+        categoria = CategoriaPreu.NORMAL,
+        error = null
+    )
+}
 ```
 
 ### composables/ComboBox.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.dades.diesSetmana
+
 /**
  * QUÉ ES: Desplegable hecho a mano.
  * SE USA: Elegir una opción entre varias.
@@ -1427,11 +1941,44 @@ fun ComboBox(
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun ComboBoxPreview() {
+    var seleccionat by remember { mutableStateOf(1) }
+    ComboBox(
+        opcions = diesSetmana,
+        seleccionat = seleccionat,
+        onSeleccionatChange = { seleccionat = it }
+    )
+}
 ```
 
 ### composables/ComptadorAmbLimits.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+
 /**
  * QUÉ ES: Contador + / − con mínimo y máximo.
  * SE USA: Cantidades.
@@ -1482,11 +2029,46 @@ private fun BotoComptador(text: String, actiu: Boolean, onClick: () -> Unit) {
             .padding(horizontal = 4.dp)
     )
 }
+
+@Preview(showBackground = true)
+@Composable
+fun ComptadorAmbLimitsPreview() {
+    var valor by remember { mutableStateOf(1) }
+    ComptadorAmbLimits(
+        valor = valor,
+        onValorChange = { valor = it },
+        minim = 1,
+        maxim = 10
+    )
+}
 ```
 
 ### composables/ElementDiccionari.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.dades.entrades
+import cat.montilivi.examen.model.Diccionari
+import cat.montilivi.examen.ui.theme.Fosc
+
 /**
  * QUÉ ES: Fila de lista pulsable con color y borde al seleccionarse.
  * SE USA: Elemento de un LazyColumn.
@@ -1521,11 +2103,55 @@ fun ElementDiccionari(
         )
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun ElementDiccionariPreview() {
+    ElementDiccionari(entrades[3], seleccionat = false, onClick = {})
+}
+
+@Preview(showBackground = true)
+@Composable
+fun ElementDiccionariSeleccionatPreview() {
+    ElementDiccionari(entrades[3], seleccionat = true, onClick = {})
+}
+
+@Preview(showBackground = true)
+@Composable
+fun ElementDiccionariTextLlargPreview() {
+    ElementDiccionari(
+        Diccionari(id = 99, paraula = "Text llarg de proba a veure que surt d'aqui, realment no tinc clar quant de llarg ha de ser aquest text pero bueno, seguirem, escrivint fins que se m'acabin les idees la veritat", traduccio = "x", color = Color(0xFFFFABE1)),
+        seleccionat = false,
+        onClick = {}
+    )
+}
 ```
 
 ### composables/MenuSeccions.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import cat.montilivi.examen.ui.theme.GrisClar
+import cat.montilivi.examen.ui.theme.Pissarra
+import cat.montilivi.examen.ui.theme.Taronja
+
 /**
  * QUÉ ES: Menú de botones con scroll horizontal y el seleccionado resaltado.
  * SE USA: Pestañas o categorías.
@@ -1578,11 +2204,77 @@ fun BotoMenuSeccio(
         )
     }
 }
+
+@Preview(showBackground = true, backgroundColor = 0xFF2D3142)
+@Composable
+fun BotoMenuSeccioDeseleccionatPreview() {
+    BotoMenuSeccio(
+        text = "Inici",
+        seleccionat = false,
+        onClick = {}
+    )
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF2D3142)
+@Composable
+fun BotoMenuSeccioSeleccionatPreview() {
+    BotoMenuSeccio(
+        text = "Inici",
+        seleccionat = true,
+        onClick = {}
+    )
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF2D3142)
+@Composable
+fun BotoMenuSeccioTextLlargPreview() {
+    BotoMenuSeccio(
+        text = "Secció amb un nom extremadament llarg",
+        seleccionat = false,
+        onClick = {}
+    )
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF2D3142)
+@Composable
+fun MenuSeccionsPreview() {
+    MenuSeccions(
+        seccions = listOf("INICI", "ACTUALITAT", "ESPORTS", "ECONOMIA", "CULTURA", "OCI"),
+        seccioSeleccionada = 0,
+        onSeccioSelected = {}
+    )
+}
 ```
 
 ### composables/MultiSelector.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.dades.colors
+import cat.montilivi.examen.dades.colorsInicials
+
 /**
  * QUÉ ES: Lista de Switch con selección múltiple.
  * SE USA: Elegir varias opciones; colores y estilo configurables.
@@ -1643,11 +2335,44 @@ fun MultiSelector(
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun MultiSelectorPreview() {
+    var seleccions by remember { mutableStateOf(colorsInicials) }
+    MultiSelector(
+        opcions = colors,
+        seleccions = seleccions,
+        onSeleccionsChange = { seleccions = it },
+        titol = "Tria els colors preferits"
+    )
+}
 ```
 
 ### composables/SelectorSexe.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.dades.Sexe
+
 /**
  * QUÉ ES: Dos selectores de 2 opciones: con casillas y con interruptor.
  * SE USA: Checkbox con selectable y Switch.
@@ -1708,11 +2433,48 @@ fun SelectorSexeSwitch(
         Text(text = Sexe.DONA.nom)
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun SelectorSexeCasellesPreview() {
+    var sexe by remember { mutableStateOf(Sexe.DONA) }
+    SelectorSexeCaselles(sexe = sexe, onSexeChange = { sexe = it })
+}
+
+@Preview(showBackground = true)
+@Composable
+fun SelectorSexeSwitchPreview() {
+    var sexe by remember { mutableStateOf(Sexe.DONA) }
+    SelectorSexeSwitch(sexe = sexe, onSexeChange = { sexe = it })
+}
 ```
 
 ### composables/SelectorStateless.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.dades.MIDES_PIZZA
+
 /**
  * QUÉ ES: Selector segmentado en píldora.
  * SE USA: Elegir un tamaño o categoría.
@@ -1749,11 +2511,42 @@ fun SelectorStateless(
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun SelectorStatelessPreview() {
+    var seleccionat by remember { mutableStateOf(MIDES_PIZZA[1]) }
+    SelectorStateless(
+        opcions = MIDES_PIZZA,
+        seleccionat = seleccionat,
+        onSeleccionatChange = { seleccionat = it }
+    )
+}
 ```
 
 ### composables/SliderNivellAngles.kt
 
 ```kotlin
+package cat.montilivi.examen.composables
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Slider
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.dades.NivellAngles
+import kotlin.math.roundToInt
+
 /**
  * QUÉ ES: Slider de 3 posiciones sobre un enum.
  * SE USA: Niveles o valoraciones.
@@ -1787,6 +2580,13 @@ fun SliderNivellAngles(
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun SliderNivellAnglesPreview() {
+    var nivell by remember { mutableStateOf(NivellAngles.MITJA) }
+    SliderNivellAngles(nivell = nivell, onNivellChange = { nivell = it })
+}
 ```
 
 ## 13. Código · Pantallas
@@ -1794,6 +2594,29 @@ fun SliderNivellAngles(
 ### ui/pantalles/PantallaComboBox.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.ComboBox
+import cat.montilivi.examen.dades.diesSetmana
+import java.util.Calendar
+
 /**
  * QUÉ ES: Uso del ComboBox con botones que cambian la selección.
  * SE USA: Índice seleccionado.
@@ -1847,11 +2670,39 @@ fun PantallaComboBox(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaComboBoxPreview() {
+    PantallaComboBox()
+}
 ```
 
 ### ui/pantalles/PantallaDeComprovacio.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.ExamenApplication
+
 /**
  * QUÉ ES: Carga un JSON en segundo plano y lo muestra como jerarquía.
  * SE USA: LaunchedEffect + suspend + LazyColumn + 'Carregant...'.
@@ -1866,7 +2717,7 @@ private class Linia(val nivell: Int, val text: String)
  */
 @Composable
 fun PantallaDeComprovacio(padding: PaddingValues, modifier: Modifier = Modifier) {
-    val repositori = (LocalContext.current.applicationContext as XuletaApplication).repositori
+    val repositori = (LocalContext.current.applicationContext as ExamenApplication).repositori
     var linies by remember { mutableStateOf<List<Linia>?>(null) }
 
     LaunchedEffect(Unit) {
@@ -1918,6 +2769,29 @@ fun PantallaDeComprovacio(padding: PaddingValues, modifier: Modifier = Modifier)
 ### ui/pantalles/PantallaEdat.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.CampEdat
+import cat.montilivi.examen.dades.EtapaVida
+
 /**
  * QUÉ ES: Edad con validación y botones de relleno rápido.
  * SE USA: Constantes, rangos y enum.
@@ -1996,11 +2870,33 @@ fun PantallaEdat(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaEdatPreview() {
+    PantallaEdat()
+}
 ```
 
 ### ui/pantalles/PantallaInici.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+
 /**
  * QUÉ ES: Menú principal: una columna de botones con scroll.
  * SE USA: Recibe una lambda por botón; no conoce la navegación.
@@ -2082,11 +2978,42 @@ fun PantallaInici(
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaIniciPreview() {
+    PantallaInici({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})
+}
 ```
 
 ### ui/pantalles/PantallaMultiSelector.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.MultiSelector
+import cat.montilivi.examen.dades.colors
+import cat.montilivi.examen.dades.colorsInicials
+
 /**
  * QUÉ ES: Uso del MultiSelector con 'Tots' y 'Cap'.
  * SE USA: List<Boolean> y filterIndexed.
@@ -2139,11 +3066,38 @@ fun PantallaMultiSelector(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaMultiSelectorPreview() {
+    PantallaMultiSelector()
+}
 ```
 
 ### ui/pantalles/PantallaNivellAngles.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.SliderNivellAngles
+import cat.montilivi.examen.dades.NivellAngles
+
 /**
  * QUÉ ES: Slider + texto explicativo + botón.
  * SE USA: Estado enum.
@@ -2189,11 +3143,38 @@ fun PantallaNivellAngles(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaNivellAnglesPreview() {
+    PantallaNivellAngles()
+}
 ```
 
 ### ui/pantalles/PantallaNumero.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.CampNumero
+
 /**
  * QUÉ ES: Validación de un número de 1 a 100.
  * SE USA: Función de error + when.
@@ -2255,11 +3236,46 @@ fun PantallaNumero(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaNumeroPreview() {
+    PantallaNumero()
+}
 ```
 
 ### ui/pantalles/PantallaPizza.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.ComptadorAmbLimits
+import cat.montilivi.examen.composables.MultiSelector
+import cat.montilivi.examen.composables.SelectorStateless
+import cat.montilivi.examen.dades.INGREDIENTS_PIZZA
+import cat.montilivi.examen.dades.MIDES_PIZZA
+import cat.montilivi.examen.dades.PIZZA_DE_LA_CASA
+import cat.montilivi.examen.dades.Pizza
+
 /**
  * QUÉ ES: Configurador completo con resumen y precio.
  * SE USA: data class como estado + copy().
@@ -2343,11 +3359,40 @@ fun PantallaPizza(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaPizzaPreview() {
+    PantallaPizza()
+}
 ```
 
 ### ui/pantalles/PantallaPreu.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.CampPreu
+import cat.montilivi.examen.dades.CategoriaPreu
+
 /**
  * QUÉ ES: Precio con categoría, rebaja y borrado.
  * SE USA: Double, coma decimal y botón enabled.
@@ -2435,11 +3480,40 @@ fun PantallaPreu(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaPreuPreview() {
+    PantallaPreu()
+}
 ```
 
 ### ui/pantalles/PantallaSexe.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import cat.montilivi.examen.composables.SelectorSexeCaselles
+import cat.montilivi.examen.composables.SelectorSexeSwitch
+import cat.montilivi.examen.dades.Sexe
+
 /**
  * QUÉ ES: Pantalla que comparte un mismo estado entre dos selectores.
  * SE USA: Ejemplo de state hoisting.
@@ -2492,11 +3566,28 @@ fun PantallaSexe(modifier: Modifier = Modifier) {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun PantallaSexePreview() {
+    PantallaSexe()
+}
 ```
 
 ### ui/pantalles/ScaffoldPersonalitzat.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.pantalles
+
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+
 /**
  * QUÉ ES: Scaffold reutilizable con TopAppBar.
  * SE USA: Recibe composables como parámetro (slots).
@@ -2532,6 +3623,35 @@ fun ScaffoldPersonalitzat(
 ### navegacio/HostNavegacio.kt
 
 ```kotlin
+package cat.montilivi.examen.navegacio
+
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.unit.dp
+import androidx.navigation.NavDestination
+import androidx.navigation.NavDestination.Companion.hasRoute
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import cat.montilivi.examen.ui.maquetes.MaquetaCalculadora
+import cat.montilivi.examen.ui.maquetes.MaquetaDiccionari
+import cat.montilivi.examen.ui.maquetes.MaquetaDuesColumnes
+import cat.montilivi.examen.ui.maquetes.MaquetaFilaBotons
+import cat.montilivi.examen.ui.maquetes.MaquetaFormulari
+import cat.montilivi.examen.ui.maquetes.MaquetaImatgeText
+import cat.montilivi.examen.ui.maquetes.MaquetaMenuSeccions
+import cat.montilivi.examen.ui.pantalles.PantallaComboBox
+import cat.montilivi.examen.ui.pantalles.PantallaDeComprovacio
+import cat.montilivi.examen.ui.pantalles.PantallaEdat
+import cat.montilivi.examen.ui.pantalles.PantallaInici
+import cat.montilivi.examen.ui.pantalles.PantallaMultiSelector
+import cat.montilivi.examen.ui.pantalles.PantallaNivellAngles
+import cat.montilivi.examen.ui.pantalles.PantallaNumero
+import cat.montilivi.examen.ui.pantalles.PantallaPizza
+import cat.montilivi.examen.ui.pantalles.PantallaPreu
+import cat.montilivi.examen.ui.pantalles.PantallaSexe
+import kotlinx.serialization.Serializable
+
 /**
  * QUÉ ES: Navegación con rutas tipadas (@Serializable).
  * SE USA: 1) crea el object Destí, 2) añade composable<Destí>, 3) navigate(Destí).
@@ -2660,10 +3780,29 @@ object DestiDades
 ### MainActivity.kt
 
 ```kotlin
+package cat.montilivi.examen
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.padding
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import cat.montilivi.examen.navegacio.HostNavegacio
+import cat.montilivi.examen.navegacio.titolPantalla
+import cat.montilivi.examen.ui.pantalles.BarraSuperior
+import cat.montilivi.examen.ui.pantalles.ScaffoldPersonalitzat
+import cat.montilivi.examen.ui.theme.ExamenTheme
+
 /**
  * QUÉ ES: punto de entrada de la app: tema + Scaffold + barra superior + navegación.
  * SE USA: para probar una sola maqueta, cambia el contenido de setContent por, p. ej.,
- *         XuletaTheme { MaquetaFormulari() }
+ *         ExamenTheme { MaquetaFormulari() }
  * ORIGEN: componibles-stateless / Aplicacio.kt
  */
 class MainActivity : ComponentActivity() {
@@ -2671,7 +3810,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            XuletaTheme {
+            ExamenTheme {
                 val controladorNavegacio = rememberNavController()
                 val entradaActual by controladorNavegacio.currentBackStackEntryAsState()
                 val titol = titolPantalla(entradaActual?.destination)
@@ -2689,11 +3828,17 @@ class MainActivity : ComponentActivity() {
 }
 ```
 
-### XuletaApplication.kt
+### ExamenApplication.kt
 
 ```kotlin
+package cat.montilivi.examen
+
+import android.app.Application
+import cat.montilivi.examen.dades.RepositoriDeUniversitats
+import cat.montilivi.examen.dades.RepositoriDeUniversitatsJson
+
 /** Classe Application: crea una sola vegada el repositori que comparteixen totes les pantalles. */
-class XuletaApplication : Application() {
+class ExamenApplication : Application() {
 
     /** Repositori únic de l'app, creat la primera vegada que es demana. */
     val repositori: RepositoriDeUniversitats by lazy { RepositoriDeUniversitatsJson(this) }
@@ -2703,6 +3848,10 @@ class XuletaApplication : Application() {
 ### model/Universitat.kt
 
 ```kotlin
+package cat.montilivi.examen.model
+
+import kotlinx.serialization.Serializable
+
 /**
  * Universitat (nivell 1 de la jerarquia).
  *
@@ -2755,6 +3904,10 @@ data class Universitat(
 ### model/Facultat.kt
 
 ```kotlin
+package cat.montilivi.examen.model
+
+import kotlinx.serialization.Serializable
+
 /**
  * Facultat (nivell 2 de la jerarquia).
  *
@@ -2813,6 +3966,10 @@ data class Facultat(
 ### model/Assignatura.kt
 
 ```kotlin
+package cat.montilivi.examen.model
+
+import kotlinx.serialization.Serializable
+
 /**
  * Assignatura (nivell 3 de la jerarquia).
  *
@@ -2878,6 +4035,10 @@ data class Assignatura(
 ### model/ConjuntDeDades.kt
 
 ```kotlin
+package cat.montilivi.examen.model
+
+import kotlinx.serialization.Serializable
+
 /**
  * Contingut sencer de `res/raw/dades.json`: les tres llistes de la jerarquia.
  *
@@ -2899,6 +4060,8 @@ data class ConjuntDeDades(
 ### model/Article.kt
 
 ```kotlin
+package cat.montilivi.examen.model
+
 data class Article(
     val id: Int,
     val titol: String,
@@ -2909,6 +4072,10 @@ data class Article(
 ### model/Diccionari.kt
 
 ```kotlin
+package cat.montilivi.examen.model
+
+import androidx.compose.ui.graphics.Color
+
 data class Diccionari (
     val id: Int,
     val paraula: String,
@@ -2920,6 +4087,12 @@ data class Diccionari (
 ### dades/RepositoriDeUniversitats.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
+import cat.montilivi.examen.model.Assignatura
+import cat.montilivi.examen.model.Facultat
+import cat.montilivi.examen.model.Universitat
+
 /**
  * Origen de dades de l'app. Les pantalles només coneixen aquesta interfície,
  * no saben d'on surten les dades (fitxer JSON, API...).
@@ -2955,6 +4128,20 @@ interface RepositoriDeUniversitats {
 ### dades/RepositoriDeUniversitatsJson.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
+import android.content.Context
+import cat.montilivi.examen.R
+import cat.montilivi.examen.model.Assignatura
+import cat.montilivi.examen.model.ConjuntDeDades
+import cat.montilivi.examen.model.Facultat
+import cat.montilivi.examen.model.Universitat
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.Json
+
 /**
  * Implementació de [RepositoriDeUniversitats] que llegeix `res/raw/dades.json`.
  * El fitxer només es llegeix la primera vegada; després les dades es guarden en memòria.
@@ -3002,6 +4189,8 @@ class RepositoriDeUniversitatsJson(context: Context) : RepositoriDeUniversitats 
 ### dades/Pizza.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
 data class Pizza(
     val mida: String = MIDES_PIZZA[1],
     val ingredients: List<Boolean> = List(INGREDIENTS_PIZZA.size) { false },
@@ -3012,6 +4201,8 @@ data class Pizza(
 ### dades/NivellAngles.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
 enum class NivellAngles(val nom: String, val descripcio: String) {
     BAIX(
         nom = "Baix",
@@ -3031,6 +4222,8 @@ enum class NivellAngles(val nom: String, val descripcio: String) {
 ### dades/Sexe.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
 enum class Sexe(val nom: String) {
     HOME("Home"),
     DONA("Dona")
@@ -3040,6 +4233,8 @@ enum class Sexe(val nom: String) {
 ### dades/EtapaVida.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
 enum class EtapaVida(val nom: String) {
     NEN("Nen"),
     ADULT("Adult"),
@@ -3050,6 +4245,8 @@ enum class EtapaVida(val nom: String) {
 ### dades/CategoriaPreu.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
 enum class CategoriaPreu(val nom: String, val simbols: Int) {
     BARAT("Barat", 1),
     NORMAL("Normal", 2),
@@ -3060,6 +4257,10 @@ enum class CategoriaPreu(val nom: String, val simbols: Int) {
 ### dades/Dades.kt
 
 ```kotlin
+package cat.montilivi.examen.dades
+
+import cat.montilivi.examen.ui.theme.Taronja
+
 val diesSetmana = listOf(
     "Diumenge", "Dilluns", "Dimarts", "Dimecres", "Dijous", "Divendres", "Dissabte"
 )
@@ -3078,6 +4279,10 @@ val PIZZA_DE_LA_CASA = Pizza(mida = MIDES_PIZZA[2], ingredients = listOf(false, 
 ### ui/theme/Color.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
 val Purple80 = Color(0xFFD0BCFF)
 val PurpleGrey80 = Color(0xFFCCC2DC)
 val Pink80 = Color(0xFFEFB8C8)
@@ -3096,6 +4301,16 @@ val Taronja = Color(0xFFEF8354)
 ### ui/theme/Type.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.theme
+
+import cat.montilivi.examen.R
+import androidx.compose.material3.Typography
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+
 /** Lletra per a títols. Només té un gruix. */
 val SourceSerif4 = FontFamily(
     Font(R.font.source_serif_4_regular)
@@ -3141,6 +4356,19 @@ val Typography = Typography(
 ### ui/theme/Theme.kt
 
 ```kotlin
+package cat.montilivi.examen.ui.theme
+
+import android.app.Activity
+import android.os.Build
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
+
 private val DarkColorScheme = darkColorScheme(
     primary = Purple80,
     secondary = PurpleGrey80,
@@ -3164,7 +4392,7 @@ private val LightColorScheme = lightColorScheme(
 )
 
 @Composable
-fun XuletaTheme(
+fun ExamenTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = false,
@@ -3186,4 +4414,334 @@ fun XuletaTheme(
         content = content
     )
 }
+```
+
+### dades/EntradesArticles.kt
+
+```kotlin
+package cat.montilivi.examen.dades
+
+import cat.montilivi.examen.model.Article
+
+val articles: List<Article> = listOf(
+    Article(
+        id = 1,
+        titol = "ARTICLE 1",
+        text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    ),
+    Article(
+        id = 2,
+        titol = "ARTICLE 2",
+        text = "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+    ),
+    Article(
+        id = 3,
+        titol = "ARTICLE 3",
+        text = "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus."
+    ),
+    Article(
+        id = 4,
+        titol = "ARTICLE 4",
+        text = "Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris."
+    ),
+    Article(
+        id = 5,
+        titol = "ARTICLE 5",
+        text = "Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Etiam tempor."
+    ),
+    Article(
+        id = 6,
+        titol = "ARTICLE 6",
+        text = "Ut ullamcorper, ligula eu tempor congue, eros est euismod turpis, id tincidunt sapien risus a quam. Maecenas fermentum consequat mi."
+    ),
+    Article(
+        id = 7,
+        titol = "ARTICLE 7",
+        text = "Donec fermentum. Pellentesque malesuada nulla a mi. Duis sapien sem, aliquet nec, commodo eget, consequat quis, neque. Aliquam faucibus."
+    ),
+    Article(
+        id = 8,
+        titol = "ARTICLE 8",
+        text = "Nunc feugiat mi a tellus consequat imperdiet. Vestibulum sapien. Proin quam. Etiam ultrices. Suspendisse potenti."
+    ),
+    Article(
+        id = 9,
+        titol = "ARTICLE 9",
+        text = "Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede."
+    ),
+    Article(
+        id = 10,
+        titol = "ARTICLE 10",
+        text = "Sed lectus. Donec mollis hendrerit risus. Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci."
+    ),
+    Article(
+        id = 11,
+        titol = "ARTICLE 11",
+        text = "Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi. Curabitur ligula sapien, tincidunt non, euismod vitae, posueres."
+    ),
+    Article(
+        id = 12,
+        titol = "ARTICLE 12",
+        text = "Praesent congue erat at massa. Sed cursus turpis vitae tortor. Donec posuere vulputate arcu. Phasellus accumsan cursus velit."
+    ),
+    Article(
+        id = 13,
+        titol = "ARTICLE 13",
+        text = "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Sed aliquam, nisi quis porttitor congue, elit erat euismod orci."
+    ),
+    Article(
+        id = 14,
+        titol = "ARTICLE 14",
+        text = "Sed nec tellus a dolor tincidunt aliquet. Phasellus magna. In hac habitasse platea dictumst. Curabitur at lacu."
+    ),
+    Article(
+        id = 15,
+        titol = "ARTICLE 15",
+        text = "Fusce id purus. Ut varius tincidunt libero. Phasellus dolor. Maecenas vestibulum mollis diam. Pellentesque ut neque."
+    ),
+    Article(
+        id = 16,
+        titol = "ARTICLE 16",
+        text = "Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In ac felis quis tortor malesuada pretium."
+    ),
+    Article(
+        id = 17,
+        titol = "ARTICLE 17",
+        text = "Pellentesque commodo eros a enim. Vestibulum turpis sem, aliquet eget, lobortis pellentesque, et, purus. Ut a nisl id ante tempus hendrerit."
+    ),
+    Article(
+        id = 18,
+        titol = "ARTICLE 18",
+        text = "Cras id dui. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Nam at tor tincidunt adipiscing elit."
+    )
+)
+```
+
+### dades/EntradesDiccionari.kt
+
+```kotlin
+package cat.montilivi.examen.dades
+
+import androidx.compose.ui.graphics.Color
+import cat.montilivi.examen.model.Diccionari
+import cat.montilivi.examen.ui.theme.Taronja
+
+val entrades: List<Diccionari> = listOf(
+    Diccionari(1,  "Rosa",     "Pink",      Color(0xFFFFABE1)),
+    Diccionari(2,  "Gris",     "Grey",      Color(0xFF8A98B1)),
+    Diccionari(3,  "Blanc",    "White",     Color(0xFFFFFFFF)),
+    Diccionari(4,  "Verd",     "Green",     Color(0xFF769A76)),
+    Diccionari(5,  "Blau",     "Blue",      Color(0xFF2471E0)),
+    Diccionari(6,  "Groc",     "Yellow",    Color(0xFFFEEA2A)),
+    Diccionari(7,  "Vermell",  "Red",       Color(0xFFA51E30)),
+    Diccionari(8,  "Lila",     "Purple",    Color(0xFF8E549F)),
+    Diccionari(9,  "Lavanda",  "Lavender",  Color(0xFFAB86FF)),
+    Diccionari(10, "Préssec",  "Peach",     Color(0xFFF6B068)),
+    Diccionari(11, "Blau cel", "Sky blue",  Color(0xFF64D0DA)),
+    Diccionari(12, "Taronja",  "Orange",    Color(0xFFFF8C1A)),
+    Diccionari(13, "Marró",    "Brown",     Color(0xFF8B5A2B)),
+    Diccionari(14, "Negre",    "Black",     Color(0xFF1C1C1C)),
+    Diccionari(15, "Turquesa", "Turquoise", Color(0xFF30D5C8)),
+    Diccionari(16, "Magenta",  "Magenta",   Color(0xFFD6249F)),
+    Diccionari(17, "Beix",     "Beige",     Color(0xFFF5E6C8)),
+    Diccionari(18, "Maragda",  "Emerald",   Color(0xFF2ECC71)),
+    Diccionari(19, "Corall",   "Coral",     Color(0xFFFF7F6B)),
+    Diccionari(20, "Marí",     "Navy",      Color(0xFF1F2A6B)),
+    Diccionari(21, "Oliva",    "Olive",     Color(0xFF8A8A3B)),
+    Diccionari(22, "Bordeus",  "Burgundy",  Color(0xFF6D1A36)),
+    Diccionari(23, "Menta",    "Mint",      Color(0xFFA8E6CF)),
+    Diccionari(24, "Daurat",   "Gold",      Color(0xFFFFC107)),
+    Diccionari(25, "Plata",    "Silver",    Color(0xFFC0C0C0)),
+    Diccionari(26, "Violeta",  "Violet",    Color(0xFF7F00FF))
+)
+```
+
+### dades/DadesDeMostra.kt
+
+```kotlin
+package cat.montilivi.examen.dades
+
+import cat.montilivi.examen.model.Assignatura
+import cat.montilivi.examen.model.Assignatura.Caracteristica
+import cat.montilivi.examen.model.Assignatura.Modalitat
+import cat.montilivi.examen.model.Facultat
+import cat.montilivi.examen.model.Universitat
+
+/** Objectes fixos, copiats del JSON, per a les `@Preview`. */
+object DadesDeMostra {
+
+    /** Universitat (nivell 1) amb `alias` null i un sol idioma. */
+    val universitat = Universitat(
+        id = "U-01",
+        nom = "Universitat Politècnica de Roca Negra",
+        sigles = "UPRN",
+        ciutat = "Roca Negra",
+        email = "info@uprn.cat",
+        descripcio = "És coneguda a tot el món per la seva escola de cartografia.",
+        alias = null,
+        anyFundacio = 1653,
+        dataInauguracio = "1653-10-03",
+        nombreEstudiants = 25650,
+        pressupostAnualMilions = 611.19,
+        puntuacio = 19,
+        titularitat = Universitat.Titularitat.PUBLICA,
+        teCampusInternacional = false,
+        logo = "https://placehold.co/200x200/4E342E/FFFFFF/png?text=UPRN",
+        colorCorporatiu = "#4E342E",
+        idiomes = listOf("Àrab"),
+        facultats = listOf("F-001", "F-010", "F-017", "F-018"),
+    )
+
+    /** Facultat (nivell 2) de [universitat]. */
+    val facultat = Facultat(
+        id = "F-001",
+        nom = "Institut d'Antropologia",
+        sigles = "IA",
+        campus = "Campus del Port",
+        descripcio = "És el centre de referència en cartografia a Font Gelada.",
+        historia = "Va començar amb un grup reduït de professors vinguts de Hyarnustar. " +
+            "Va signar un conveni d'intercanvi amb l'acadèmia de Iron Hills. " +
+            "Un llegat de Amymone va permetre construir-hi la biblioteca.",
+        alias = null,
+        idUniversitat = "U-01",
+        anyCreacio = 2020,
+        dataCreacio = "2020-08-27",
+        nombreProfessors = 274,
+        nombreEstudiants = 5496,
+        superficieMetresQuadrats = 48938.98,
+        pressupostMilions = 30.01,
+        valoracioDocencia = 8,
+        area = Facultat.Area.HUMANITATS,
+        activa = true,
+        foto = "https://cdn.stocksnap.io/img-thumbs/960w/1D180509DF.jpg",
+        color = "#BF4EF2",
+        titulacions = listOf("Grau de Filologia", "Doble Grau de Filosofia"),
+        assignatures = listOf("A0001", "A0030", "A0049", "A0062", "A0097"),
+    )
+
+    /** Assignatura amb tots els camps opcionals plens: observacions, etiquetes i tres característiques. */
+    val assignaturaCompleta = Assignatura(
+        id = "A0062",
+        nom = "Laboratori de Psicologia III",
+        codi = "LL0062",
+        descripcio = "Es basa en casos pràctics documentats a Vallboira.",
+        continguts = "Aplicacions a arquitectura. Mètodes quantitatius i anàlisi de resultats. " +
+            "Evolució històrica de la disciplina a Warning beacons of Gondor.",
+        idFacultat = "F-001",
+        credits = 4.5,
+        horesSetmanals = 3,
+        curs = 3,
+        dificultat = 66,
+        dataInici = "2023-02-08",
+        modalitat = Modalitat.DUAL,
+        obligatoria = true,
+        notaMinimaAprovacio = 5.0,
+        imatge = "https://cdn.stocksnap.io/img-thumbs/960w/GTWPBBTRRN.jpg",
+        colorIdentificador = "#A67BC6",
+        etiquetes = listOf("Recerca", "Treball de camp"),
+        competencies = listOf("Pensament crític", "Comunicació oral", "Resolució de problemes"),
+        observacions = "Es recomana tenir un nivell mitjà d'anglès.",
+        caracteristiques = setOf(Caracteristica.PROJECTE, Caracteristica.PRACTIQUES, Caracteristica.TREBALL_GRUPAL),
+    )
+
+    /** Assignatura amb els opcionals buits: observacions null, sense etiquetes i una sola característica. */
+    val assignaturaBuida = Assignatura(
+        id = "A0030",
+        nom = "Fonaments de Sociologia III",
+        codi = "NK0030",
+        descripcio = "Es basa en casos pràctics documentats a Ny Sar.",
+        continguts = "Disseny i desenvolupament d'un projecte final. Evolució històrica de la disciplina a Mines of Moria.",
+        idFacultat = "F-001",
+        credits = 6.0,
+        horesSetmanals = 4,
+        curs = 4,
+        dificultat = 88,
+        dataInici = "2022-02-02",
+        modalitat = Modalitat.PRESENCIAL,
+        obligatoria = true,
+        notaMinimaAprovacio = 4.5,
+        imatge = "https://cdn.stocksnap.io/img-thumbs/960w/0SP70JWWOK.jpg",
+        colorIdentificador = "#7F2DE5",
+        etiquetes = emptyList(),
+        competencies = listOf("Treball en equip"),
+        observacions = null,
+        caracteristiques = setOf(Caracteristica.PROJECTE),
+    )
+
+    /** Assignatura amb valors límit: 12 crèdits, 8 hores setmanals i dificultat només 7 (barra gairebé buida). */
+    val assignaturaLimit = Assignatura(
+        id = "A0097",
+        nom = "Principis de Sociologia II",
+        codi = "SK0097",
+        descripcio = "Introdueix els conceptes bàsics i les aplicacions més habituals de la matèria.",
+        continguts = "Mètodes quantitatius i anàlisi de resultats. Disseny i desenvolupament d'un projecte final.",
+        idFacultat = "F-001",
+        credits = 12.0,
+        horesSetmanals = 8,
+        curs = 1,
+        dificultat = 7,
+        dataInici = "2025-02-11",
+        modalitat = Modalitat.EN_LINIA,
+        obligatoria = true,
+        notaMinimaAprovacio = 4.5,
+        imatge = "https://cdn.stocksnap.io/img-thumbs/960w/3KMIS07MEV.jpg",
+        colorIdentificador = "#6EE0E1",
+        etiquetes = emptyList(),
+        competencies = listOf("Competència digital"),
+        observacions = null,
+        caracteristiques = setOf(Caracteristica.PRACTIQUES, Caracteristica.TREBALL_GRUPAL),
+    )
+
+    /** Les tres assignatures de mostra de [facultat]. */
+    val assignatures = listOf(assignaturaCompleta, assignaturaBuida, assignaturaLimit)
+}
+```
+
+### res/values/strings.xml
+
+```xml
+<resources>
+    <string name="app_name">Examen</string>
+
+    <string name="etiqueta_paraula">Paraula</string>
+    <string name="etiqueta_traduccio">Traducció</string>
+    <string name="hint_camp">Paraula (max 20 lletres)</string>
+    <string name="boto_esborra">Esborra</string>
+    <string name="titol_llista">Afegeix - Edita - Esborra</string>
+
+    <string name="titol_dues_columnes">Dues columnes</string>
+
+    <string name="menu_inici">Inici</string>
+    <string name="menu_actualitat">Actualitat</string>
+    <string name="menu_esports">Esports</string>
+    <string name="menu_economia">Economia</string>
+    <string name="menu_cultura">Cultura</string>
+    <string name="menu_oci">Oci</string>
+
+    <!-- Titularitat -->
+    <string name="titularitat_publica">Pública</string>
+    <string name="titularitat_privada">Privada</string>
+    <string name="titularitat_concertada">Concertada</string>
+    <string name="titularitat_consorciada">Consorciada</string>
+
+    <!-- Area -->
+    <string name="area_ciencies">Ciències</string>
+    <string name="area_salut">Salut</string>
+    <string name="area_enginyeria">Enginyeria</string>
+    <string name="area_humanitats">Humanitats</string>
+    <string name="area_ciencies_socials">Ciències socials</string>
+    <string name="area_arts">Arts</string>
+
+    <!-- Modalitat -->
+    <string name="modalitat_presencial">Presencial</string>
+    <string name="modalitat_semipresencial">Semipresencial</string>
+    <string name="modalitat_en_linia">En línia</string>
+    <string name="modalitat_dual">Dual</string>
+
+    <!-- Caracteristica -->
+    <string name="caracteristica_projecte">Projecte</string>
+    <string name="caracteristica_practiques">Pràctiques</string>
+    <string name="caracteristica_treball_grupal">Treball grupal</string>
+    <string name="caracteristica_presentacions">Presentacions</string>
+</resources>
 ```

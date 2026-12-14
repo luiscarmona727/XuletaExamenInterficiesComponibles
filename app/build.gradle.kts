@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "cat.montilivi.xuleta"
+    namespace = "cat.montilivi.examen"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "cat.montilivi.xuleta"
+        applicationId = "cat.montilivi.examen"
         minSdk = 28
         targetSdk = 37
         versionCode = 1
