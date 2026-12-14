@@ -100,7 +100,7 @@ plugins {
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
-    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.kotlin.serialization)   // SIN apply false
 }
 dependencies {
     implementation(libs.androidx.navigation.compose)
@@ -108,6 +108,10 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.extended)
 }
 ```
+
+OJO: `apply false` solo va en el `build.gradle.kts` de la raíz. Si lo pones también en el de `app`, el plugin no se activa: compila sin errores pero la app se cierra al abrir con `SerializationException: Serializer for class 'DestiInici' is not found`.
+
+Si la app se cierra al abrir, busca `FATAL EXCEPTION` en Logcat: la línea siguiente dice el motivo.
 
 Alternativa del proyecto stateless (mejor la de arriba: el plugin debe ir a la par con la versión de Kotlin):
 
